@@ -22,3 +22,5 @@
 ## Evidence
 
 - `step-01-homepage-403-forbidden-2026-11-28.png` — tangkapan halaman 403 (dikonversi dari PDF bukti browser, 28 Nov 2026 10:15 WIB)
+
+- **Retest 29 Nov 2026, 08.43–08.45 WIB (RAMA NITTIA KHADIFA):** Homepage MASIH `403 Forbidden` di browser Chrome tester (judul tab "403 Forbidden", teks "Access to this resource on the server is denied!"); curl dari VM juga masih 403 di homepage (dan 404 di /produk/detail/wingko-171448 dan /k/ojek). Tidak ada katalog, pencarian, menu, maupun tombol login — seluruh fitur situs tetap tidak bisa diakses. Retest IDB-BUG-001 s.d. 006 hari ini BLOCKED oleh bug ini. Bukti: step-02-homepage-403-2026-11-29.png (Microlink). Status tetap Open.
