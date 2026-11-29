@@ -12,10 +12,10 @@
 - **Actual result:** Halaman menampilkan error `403 Forbidden` dengan teks "Access to this resource on the server is denied!". Tidak ada konten homepage sama sekali, sehingga seluruh fitur situs tidak bisa diakses dari homepage. Server merespons (bukan timeout / DNS gagal): HTTP 403, body 787 byte, header `Server: hcdn`, `platform: hostinger`.
 - **Severity:** Critical — fungsi inti / seluruh sistem tidak dapat digunakan
 - **Priority:** P1 — perlu ditangani segera
-- **Evidence path:** `05-Manual-Testing/testing-evidence/IDB-BUG-007/step-01-homepage-403-forbidden-2026-11-28.png`, `05-Manual-Testing/testing-evidence/IDB-BUG-007/execution-notes.md`
+- **Evidence path:** `05-Manual-Testing/testing-evidence/IDB-BUG-007/step-01-homepage-403-forbidden-2026-11-28.png`, `05-Manual-Testing/testing-evidence/IDB-BUG-007/step-02-homepage-403-2026-11-29.png`, `05-Manual-Testing/testing-evidence/IDB-BUG-007/execution-notes.md`
 - **Reporter / date:** raouy / Sabtu, 28 Nov 2026, 10:14–10:15 WIB (03:14–03:15 UTC)
 - **Status:** Open
-- **Retest result:** Belum ada — perlu retest setelah perbaikan di sisi hosting/server.
+- **Retest result:** 29 Nov 2026, 08.43–08.45 WIB — homepage MASIH `403 Forbidden` di browser Chrome tester (judul tab "403 Forbidden", teks "Access to this resource on the server is denied!"); curl dari VM juga masih 403 di homepage (dan 404 di /produk/detail/wingko-171448 dan /k/ojek). Tidak ada katalog, pencarian, menu, maupun tombol login — seluruh fitur situs tetap tidak bisa diakses. Retest bug IDB-BUG-001 s.d. 006 hari ini BLOCKED oleh bug ini. Bukti: step-02-homepage-403-2026-11-29.png (Microlink). Status tetap Open.
 
 ## Bukti verifikasi
 
