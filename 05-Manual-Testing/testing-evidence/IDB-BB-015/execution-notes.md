@@ -36,3 +36,5 @@ Login sebagai ramanitiak, buka https://idbotani.com/k/ojek. Halaman "Pesan Layan
 TETAP TIDAK ADA bagian "Daftar Produk" maupun field nama produk/qty — meski sudah login. IDB-BUG-006 tetap Open; login bukan penyebab. Formulir tidak diisi dan tidak dikirim.
 
 Catatan: halaman /k/ojek saat login tidak bisa di-capture jadi PNG lewat Microlink — bukti PNG re-check hari ini tidak ada; hasil dicatat di notes ini.
+
+- **Re-check 29 Nov 2026, 08.43–08.45 WIB:** BLOCKED oleh IDB-BUG-007 — homepage masih `403 Forbidden` di browser Chrome tester; halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. IDB-BUG-006 tetap Open. Formulir tidak diisi/dikirim.
