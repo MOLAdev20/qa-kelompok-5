@@ -16,5 +16,8 @@
 | IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/step-01-tanpa-daftar-produk.png | Halaman /k/ojek tanpa bagian Daftar Produk (sebagai tamu) |
 | IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/execution-notes.md | Catatan eksekusi OJEK: Daftar Produk tidak tampil |
 | IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/step-02-ojek-login-2026-11-27.png | Re-check 27 Nov 2026 saat login: Daftar Produk tetap tidak ada di /k/ojek |
+| IDB-BUG-007 | Smoke test | 05-Manual-Testing/testing-evidence/IDB-BUG-007/step-01-homepage-403-forbidden-2026-11-28.png | Homepage 403 Forbidden, 28 Nov 2026 10:14 WIB (pelapor raouy) |
+| IDB-BUG-007 | Smoke test | 05-Manual-Testing/testing-evidence/IDB-BUG-007/step-02-homepage-403-2026-11-29.png | Retest 29 Nov 2026: homepage masih 403 Forbidden (Microlink) |
+| IDB-BUG-007 | Smoke test | 07-Bug-Reports/IDB-BUG-007-homepage-403-forbidden.md | Laporan bug + hasil retest 29 Nov 2026 |
 
 Evidence disimpan di `05-Manual-Testing/testing-evidence/` dan dirujuk dari bug report.
