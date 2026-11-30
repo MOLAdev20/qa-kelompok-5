@@ -38,3 +38,4 @@ TETAP TIDAK ADA bagian "Daftar Produk" maupun field nama produk/qty — meski su
 Catatan: halaman /k/ojek saat login tidak bisa di-capture jadi PNG lewat Microlink — bukti PNG re-check hari ini tidak ada; hasil dicatat di notes ini.
 
 - **Re-check 29 Nov 2026, 08.43–08.45 WIB:** BLOCKED oleh IDB-BUG-007 — homepage masih `403 Forbidden` di browser Chrome tester; halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. IDB-BUG-006 tetap Open. Formulir tidak diisi/dikirim.
+- **Re-check 30 Nov 2026, 08.42–08.50 WIB:** BLOCKED oleh IDB-BUG-007 — homepage masih `403 Forbidden` di browser Chrome tester (08.44 WIB); halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. IDB-BUG-006 tetap Open. Formulir tidak diisi/dikirim.
