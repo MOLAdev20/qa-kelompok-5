@@ -16,7 +16,7 @@
 - **Evidence path:** `05-Manual-Testing/testing-evidence/IDB-BUG-009/execution-notes.md`
 - **Reporter / date:** raouy / Selasa, 1 Des 2026, ~18:00–18:03 WIB (11:00–11:03 UTC)
 - **Status:** Open
-- **Retest result:** —
+- **Retest result:** 1 Des 2026, ~18:13–18:17 WIB — direproduksi ulang di browser: login dengan qa-unregistered-test@example.com menampilkan lagi notifikasi "Gagal! Akun tidak ditemukan didatabase!" (persisten, halaman beralih ke tab Daftar). Status tetap Open.
 
 ## Catatan
 
