@@ -16,3 +16,9 @@
 - **Retest 29 Nov 2026, 08.43–08.45 WIB:** BLOCKED oleh IDB-BUG-007 — homepage masih `403 Forbidden` di browser Chrome tester, halaman detail Wingko tidak bisa dibuka, tidak ada putusan baru hari ini. IDB-BUG-005 tetap Open.
 - **Retest 30 Nov 2026, 08.42–08.50 WIB:** BLOCKED oleh IDB-BUG-007 — homepage masih `403 Forbidden` di browser Chrome tester (08.44 WIB) dan via curl, halaman detail Wingko tidak bisa dibuka, tidak ada putusan baru hari ini. IDB-BUG-005 tetap Open.
 - **Retest 1 Des 2026, 08.42–08.55 WIB:** BLOCKED oleh IDB-BUG-007 — homepage masih `403 Forbidden` di browser Chrome tester (08.43 WIB) dan via curl, halaman detail Wingko tidak bisa dibuka, tidak ada putusan baru hari ini. IDB-BUG-005 tetap Open.
+
+## Retest sore 1 Des 2026, 21:14–21:17 WIB (sebagai tamu)
+
+Harga utama Wingko masih "3,500" tanpa awalan "Rp" (di bawahnya "Minimal Order 10 Pc"); produk terkait di bawahnya justru sudah memakai "Rp 3.500". IDB-BUG-005 tetap Open.
+
+Bukti: step-03-retest-detail-wingko-2026-12-01.png (tangkapan halaman dari cloud browser, dikonversi dari PDF).
