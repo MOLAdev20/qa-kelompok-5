@@ -1,0 +1,40 @@
+# Execution Notes — IDB-BUG-008 (SSO Google)
+
+**Tanggal:** Selasa, 1 Des 2026, ~18:00–18:03 WIB (11:00–11:03 UTC)
+**Tester:** raouy (pengujian lewat Chrome Extension di Windows; akun Google dipilih sendiri oleh pengguna)
+**Terkait:** IDB-BB-006 (Authentication), `03-QA-Planning/metode-pengetesan.md` (black-box), FLOW-04 di `04-Test-Cases/test-flows.md`
+
+## Konteks
+
+Google Login berstatus PENDING sejak 25–28 Nov 2026 karena memerlukan klik sadar pengguna
+di pemilih akun Google. Pengujian ini menuntaskan status tersebut: pemilih akun sudah diklik
+oleh pengguna sendiri (akun Fabian Jsn, fabianjsn@gmail.com) dan alur SSO gagal di callback.
+
+## Langkah yang dijalankan
+
+1. Beranda https://idbotani.com/ dibuka dulu dan tampil normal (konfirmasi browser bahwa
+   IDB-BUG-007 pulih): header hijau, kolom pencarian "Cari di Idbotani...", tautan
+   Login/Register, kartu saldo "Rp 0 / Cashback Rp 0", menu bawah, produk lengkap dengan
+   harga (Wingko Rp 3.500, Sambal Pecel Rp 25.000, Dodol Rp 8.000, Milk Cheese Rp 10.000,
+   Ikan Hias Platy Coral Rp 990, Ikan Hias Manfish Platinum Rp 4.500).
+2. Buka https://idbotani.com/auth/login — tab Masuk tampil: field "Email / No. Handphone",
+   tombol "Masuk", "Lupa Password?", link Daftar, pemisah "metode lainnya", tombol "Google".
+3. Klik tombol "Google" → diarahkan ke pemilih akun Google (accounts.google.com),
+   "Pilih akun — Lanjutkan ke idbotani.com", tanpa error.
+4. Pilih akun Fabian Jsn (fabianjsn@gmail.com) → layar persetujuan Google
+   "Login ke idbotani.com" (berbagi nama, foto profil, alamat email) → klik "Lanjutkan".
+5. Situs kembali ke https://idbotani.com/auth/login dengan spanduk error merah muda:
+   "Maaf, Referral google_login Tidak ditemukan..." — formulir Daftar tampil, header masih
+   menampilkan Login/Register, pengguna tetap belum login.
+
+## Hasil
+
+- **FAIL** — daftar/masuk via SSO Google tidak dapat dilanjutkan. Gagal di langkah
+  callback/redirect ke idbotani.com; kemungkinan konfigurasi callback/referral
+  "google_login" di sisi server (perlu diverifikasi pengembang).
+- Tidak ada pesanan, pembayaran, atau perubahan data akun selama pengujian.
+
+## Screenshot
+
+- Belum tersedia pada run ini — bukti berupa catatan eksekusi ini dan teks error persis
+  di atas. Screenshot spanduk error dapat ditambahkan pada retest berikutnya.
