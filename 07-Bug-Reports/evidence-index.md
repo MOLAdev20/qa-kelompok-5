@@ -23,5 +23,9 @@
 | IDB-BUG-007 | Smoke test | 07-Bug-Reports/IDB-BUG-007-homepage-403-forbidden.md | Laporan bug + hasil retest 29 Nov 2026 |
 | IDB-BUG-007 | Smoke test | 07-Bug-Reports/IDB-BUG-007-homepage-403-forbidden.md | Laporan bug + hasil retest 30 Nov 2026 |
 | IDB-BUG-007 | Smoke test | 07-Bug-Reports/IDB-BUG-007-homepage-403-forbidden.md | Laporan bug + hasil retest 1 Des 2026 |
+| IDB-BUG-008 | IDB-BB-006 | 07-Bug-Reports/IDB-BUG-008-google-sso-callback-gagal.md | SSO Google gagal di callback: "Referral google_login Tidak ditemukan" |
+| IDB-BUG-008 | IDB-BB-006 | 05-Manual-Testing/testing-evidence/IDB-BUG-008/execution-notes.md | Catatan eksekusi SSO Google, 1 Des 2026 |
+| IDB-BUG-009 | IDB-BB-006 | 07-Bug-Reports/IDB-BUG-009-login-akun-tidak-ditemukan.md | Notifikasi login akun belum terdaftar: "Gagal! Akun tidak ditemukan didatabase!" |
+| IDB-BUG-009 | IDB-BB-006 | 05-Manual-Testing/testing-evidence/IDB-BUG-009/execution-notes.md | Catatan eksekusi login akun belum terdaftar, 1 Des 2026 |
 
 Evidence disimpan di `05-Manual-Testing/testing-evidence/` dan dirujuk dari bug report.
