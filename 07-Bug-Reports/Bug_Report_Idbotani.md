@@ -12,6 +12,7 @@
 - **Retest:** Minggu, 29 November 2026, 08:43–08:45 WIB — BLOCKED oleh IDB-BUG-007: homepage masih `403 Forbidden` di browser Chrome tester (juga 403 via curl), jadi retest IDB-BUG-001 s.d. 006 tidak bisa dijalankan hari ini — status keenamnya tetap Open tanpa putusan baru. Lupa Password: tidak ada permintaan reset baru (halaman tidak bisa dibuka); email reset IdBotani tetap TIDAK DITEMUKAN di Gmail (pencarian "idbotani" hanya undangan GitHub 21 Nov; email terbaru wondr 29 Nov 01.34 WIB) — tapi karena tidak ada permintaan baru, ketiadaan ini adalah hal yang diharapkan dan bukan bukti baru soal BUG-001. Google Login: masih pending, tidak ada tab pemilih akun terbuka. Re-check IDB-BB-015: tidak bisa dijalankan. Lihat log 29 Nov.
 - **Retest:** Senin, 30 November 2026, 08:42–08:50 WIB — BLOCKED oleh IDB-BUG-007: homepage masih `403 Forbidden` di browser Chrome tester (08.44 WIB) dan via curl, jadi retest IDB-BUG-001 s.d. 006 tidak bisa dijalankan hari ini — status keenamnya tetap Open tanpa putusan baru. Lupa Password: tidak ada permintaan reset baru (halaman tidak bisa dibuka); email reset tidak dicek ulang karena tidak ada permintaan baru. Google Login: masih pending, tidak ada tab pemilih akun terbuka. Re-check IDB-BB-015: tidak bisa dijalankan. Lihat log 30 Nov.
 - **Retest:** Selasa, 1 Desember 2026, 08:42–08:55 WIB — BLOCKED oleh IDB-BUG-007: homepage masih `403 Forbidden` di browser Chrome tester (08.43 WIB) dan via curl, jadi retest IDB-BUG-001 s.d. 006 tidak bisa dijalankan hari ini — status keenamnya tetap Open tanpa putusan baru. Lupa Password: tidak ada permintaan reset baru (halaman tidak bisa dibuka); email reset tidak dicek ulang karena tidak ada permintaan baru. Google Login: masih pending, tidak ada tab pemilih akun terbuka. Re-check IDB-BB-015: tidak bisa dijalankan. Lihat log 1 Des.
+- **Retest:** Selasa, 1 Desember 2026, 21:14–21:17 WIB (sore, sebagai tamu) — situs pulih (homepage 200; BUG-007 Fixed, sudah dikonfirmasi Fabian 17:57 WIB dan terverifikasi ulang sebagai tamu 21:14 WIB). Retest tamu: BUG-003, 004, 005, 006 masih reproduksi, tetap Open. BUG-001, 002, Lupa Password, Google Login tidak ter-retest sore ini (butuh login; percobaan login menunggu email di kartu, tugas berakhir tanpa login). Lihat log 1 Des sore.
 
 ## Ringkasan
 
@@ -112,6 +113,7 @@
 - **Retest result:** 29 Nov 2026, 08.43–08.45 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail/keranjang tidak bisa dibuka, tidak ada item ditambahkan, tidak ada putusan baru hari ini. Keranjang ditinggalkan kosong/tidak disentuh. Status tetap Open.
 - **Retest result:** 30 Nov 2026, 08.42–08.50 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail/keranjang tidak bisa dibuka, tidak ada item ditambahkan, tidak ada putusan baru hari ini. Keranjang ditinggalkan kosong/tidak disentuh. Status tetap Open.
 - **Retest result:** 1 Des 2026, 08.42–08.55 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail/keranjang tidak bisa dibuka, tidak ada item ditambahkan, tidak ada putusan baru hari ini. Keranjang ditinggalkan kosong/tidak disentuh. Status tetap Open.
+- **Retest result:** 1 Des 2026, 21:14–21:17 WIB (sore, sebagai tamu) — masih reproduksi: Wingko ditambah dengan Quantity 1, di keranjang menjadi "Qty. 10 x Rp 3.500", Subtotal/Total Rp 35.000; modal hanya "Berhasil Ditambahkan" tanpa pemberitahuan kenaikan jumlah. Terjadi pada 3 pengulangan. Produk mencantumkan "Minimal Order 10 Pc" dan "Stok 10 Pc". Keranjang dikembalikan kosong. Bukti: step-02-retest-keranjang-qty-2026-12-01.png. Status tetap Open.
 
 ---
 
@@ -139,6 +141,7 @@
 - **Retest result:** 29 Nov 2026, 08.43–08.45 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman keranjang tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 - **Retest result:** 30 Nov 2026, 08.42–08.50 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman keranjang tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 - **Retest result:** 1 Des 2026, 08.42–08.55 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman keranjang tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
+- **Retest result:** 1 Des 2026, 21:14–21:17 WIB (sore, sebagai tamu) — masih reproduksi: setelah item dihapus (tombol ×) tanpa reload, baris item hilang dan lencana keranjang 0, tetapi panel ringkasan kanan masih menampilkan "Subtotal Rp 35.000", "Total 35.000" beserta tombol "Lanjut ke Pembayaran" (terlihat di tangkapan langsung sesaat setelah hapus; file PDF yang diekspor beberapa detik kemudian me-render ulang halaman sehingga menampilkan keranjang kosong). Terjadi pada 3 pengulangan. Bukti: step-03-retest-hapus-keranjang-2026-12-01.png. Status tetap Open.
 
 ---
 
@@ -166,6 +169,7 @@
 - **Retest result:** 29 Nov 2026, 08.43–08.45 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 - **Retest result:** 30 Nov 2026, 08.42–08.50 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 - **Retest result:** 1 Des 2026, 08.42–08.55 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
+- **Retest result:** 1 Des 2026, 21:14–21:17 WIB (sore, sebagai tamu) — masih reproduksi: harga utama Wingko masih "3,500" tanpa awalan "Rp" (di bawahnya "Minimal Order 10 Pc"); produk terkait di bawahnya justru sudah memakai "Rp 3.500". Bukti: step-03-retest-detail-wingko-2026-12-01.png. Status tetap Open.
 
 ---
 
@@ -192,4 +196,5 @@
 - **Retest result:** 29 Nov 2026, 08.43–08.45 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 - **Retest result:** 30 Nov 2026, 08.42–08.50 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 - **Retest result:** 1 Des 2026, 08.42–08.55 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
+- **Retest result:** 1 Des 2026, 21:14–21:17 WIB (sore, sebagai tamu) — masih reproduksi: halaman /k/ojek hanya menampilkan formulir kurir (Instant/Regular, Nama, No. WhatsApp, Alamat Jemput/Tujuan, Hitung Ongkir, Catatan, Pesan Sekarang) dan History kosong; tidak ada bagian "Daftar Produk" maupun kolom nama produk/jumlah. Bukti: step-02-tanpa-daftar-produk-2026-12-01.png. Status tetap Open.
 - **Catatan:** Precondition IDB-BB-015 perlu ditinjau — bukan soal login.

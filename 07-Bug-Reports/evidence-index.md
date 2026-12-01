@@ -28,4 +28,10 @@
 | IDB-BUG-009 | IDB-BB-006 | 07-Bug-Reports/IDB-BUG-009-login-akun-tidak-ditemukan.md | Notifikasi login akun belum terdaftar: "Gagal! Akun tidak ditemukan didatabase!" |
 | IDB-BUG-009 | IDB-BB-006 | 05-Manual-Testing/testing-evidence/IDB-BUG-009/execution-notes.md | Catatan eksekusi login akun belum terdaftar, 1 Des 2026 |
 
+| IDB-BUG-007 | Smoke test | 05-Manual-Testing/testing-evidence/IDB-BUG-007/step-03-homepage-pulih-2026-12-01.png | Homepage pulih, retest sore 1 Des 2026 |
+| IDB-BUG-003 | IDB-BB-007 | 05-Manual-Testing/testing-evidence/IDB-BB-007/step-02-retest-keranjang-qty-2026-12-01.png | Qty 1 → 10 tanpa pemberitahuan, retest sore 1 Des 2026 |
+| IDB-BUG-004 | IDB-BB-007 | 05-Manual-Testing/testing-evidence/IDB-BB-007/step-03-retest-hapus-keranjang-2026-12-01.png | Ringkasan basi setelah hapus (file me-render ulang: keranjang kosong), retest sore 1 Des 2026 |
+| IDB-BUG-005 | IDB-BB-005 | 05-Manual-Testing/testing-evidence/IDB-BB-005/step-03-retest-detail-wingko-2026-12-01.png | Harga "3,500" tanpa "Rp", retest sore 1 Des 2026 |
+| IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/step-02-tanpa-daftar-produk-2026-12-01.png | Halaman /k/ojek tanpa Daftar Produk, retest sore 1 Des 2026 |
+
 Evidence disimpan di `05-Manual-Testing/testing-evidence/` dan dirujuk dari bug report.
