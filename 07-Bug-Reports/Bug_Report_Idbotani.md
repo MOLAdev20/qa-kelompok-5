@@ -11,6 +11,7 @@
 - **Retest:** Sabtu, 28 November 2026, 08:43–08:48 WIB — keenam bug masih reproduksi (lihat "Retest result" tiap bug). Lupa Password: email reset yang diminta 27 Nov 08.47 WIB TIDAK DITEMUKAN di Gmail setelah ~24 jam (Inbox/Spam/All Mail dicari; email terbaru wondr 28 Nov 02.25 WIB) — keterlambatan kini tersingkir, mendukung IDB-BUG-001. Google Login: tab pemilih akun dari 27 Nov sudah tertutup; masih pending klik pengguna. Re-check IDB-BB-015 saat login: Daftar Produk tetap tidak ada.
 - **Retest:** Minggu, 29 November 2026, 08:43–08:45 WIB — BLOCKED oleh IDB-BUG-007: homepage masih `403 Forbidden` di browser Chrome tester (juga 403 via curl), jadi retest IDB-BUG-001 s.d. 006 tidak bisa dijalankan hari ini — status keenamnya tetap Open tanpa putusan baru. Lupa Password: tidak ada permintaan reset baru (halaman tidak bisa dibuka); email reset IdBotani tetap TIDAK DITEMUKAN di Gmail (pencarian "idbotani" hanya undangan GitHub 21 Nov; email terbaru wondr 29 Nov 01.34 WIB) — tapi karena tidak ada permintaan baru, ketiadaan ini adalah hal yang diharapkan dan bukan bukti baru soal BUG-001. Google Login: masih pending, tidak ada tab pemilih akun terbuka. Re-check IDB-BB-015: tidak bisa dijalankan. Lihat log 29 Nov.
 - **Retest:** Senin, 30 November 2026, 08:42–08:50 WIB — BLOCKED oleh IDB-BUG-007: homepage masih `403 Forbidden` di browser Chrome tester (08.44 WIB) dan via curl, jadi retest IDB-BUG-001 s.d. 006 tidak bisa dijalankan hari ini — status keenamnya tetap Open tanpa putusan baru. Lupa Password: tidak ada permintaan reset baru (halaman tidak bisa dibuka); email reset tidak dicek ulang karena tidak ada permintaan baru. Google Login: masih pending, tidak ada tab pemilih akun terbuka. Re-check IDB-BB-015: tidak bisa dijalankan. Lihat log 30 Nov.
+- **Retest:** Selasa, 1 Desember 2026, 08:42–08:55 WIB — BLOCKED oleh IDB-BUG-007: homepage masih `403 Forbidden` di browser Chrome tester (08.43 WIB) dan via curl, jadi retest IDB-BUG-001 s.d. 006 tidak bisa dijalankan hari ini — status keenamnya tetap Open tanpa putusan baru. Lupa Password: tidak ada permintaan reset baru (halaman tidak bisa dibuka); email reset tidak dicek ulang karena tidak ada permintaan baru. Google Login: masih pending, tidak ada tab pemilih akun terbuka. Re-check IDB-BB-015: tidak bisa dijalankan. Lihat log 1 Des.
 
 ## Ringkasan
 
@@ -24,7 +25,7 @@
 | IDB-BUG-006 | Daftar Produk OJEK tidak tampil untuk tamu | Low | P3 | IDB-BB-015 | Open |
 | IDB-BUG-007 | Homepage mengembalikan 403 Forbidden, situs tidak bisa diakses | Critical | P1 | Smoke test | Open |
 
-> IDB-BUG-007 dilaporkan terpisah di `07-Bug-Reports/IDB-BUG-007-homepage-403-forbidden.md` (pelapor raouy, 28 Nov 2026 10:14 WIB); retest 29 Nov 2026: masih reproduksi; retest 30 Nov 2026: masih reproduksi (hari ke-3).
+> IDB-BUG-007 dilaporkan terpisah di `07-Bug-Reports/IDB-BUG-007-homepage-403-forbidden.md` (pelapor raouy, 28 Nov 2026 10:14 WIB); retest 29 Nov 2026: masih reproduksi; retest 30 Nov 2026: masih reproduksi (hari ke-3); retest 1 Des 2026: masih reproduksi (hari ke-4).
 
 ---
 
@@ -52,6 +53,7 @@
 - **Retest result:** 28 Nov 2026, 08.44 WIB — OTP diminta lagi; kode tetap tampil di halaman OTP. Email reset Lupa Password yang diminta 27 Nov 08.47 WIB TIDAK DITEMUKAN di Gmail setelah ~24 jam (Inbox/Spam/All Mail dicari; email terbaru di Inbox wondr 28 Nov 02.25 WIB; Kredivo 27 Nov 08.40 WIB — 7 menit sebelum permintaan reset — juga tidak ada email IdBotani di antaranya) — keterlambatan kini tersingkir, pengiriman email situs bermasalah. Status tetap Open.
 - **Retest result:** 29 Nov 2026, 08.43–08.45 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): login dan halaman OTP tidak bisa dibuka, jadi tidak ada putusan baru hari ini. Permintaan reset Lupa Password tidak dilakukan; email reset IdBotani tetap tidak ditemukan di Gmail (pencarian "idbotani" hanya undangan GitHub 21 Nov) — ketiadaan ini diharapkan karena tidak ada permintaan baru, bukan bukti baru. Status tetap Open.
 - **Retest result:** 30 Nov 2026, 08.42–08.50 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): login dan halaman OTP tidak bisa dibuka, tidak ada putusan baru hari ini. Permintaan reset Lupa Password tidak dilakukan; email reset tidak dicek ulang karena tidak ada permintaan baru. Status tetap Open.
+- **Retest result:** 1 Des 2026, 08.42–08.55 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): login dan halaman OTP tidak bisa dibuka, tidak ada putusan baru hari ini. Permintaan reset Lupa Password tidak dilakukan; email reset tidak dicek ulang karena tidak ada permintaan baru. Status tetap Open.
 
 ---
 
@@ -78,6 +80,7 @@
 - **Retest result:** 28 Nov 2026, 08.44–08.45 WIB — keenam kotak kode tetap terisi otomatis oleh halaman saat pertama tampil; klik "Proses Token" → verifikasi berhasil, login selesai ke /main. Status tetap Open.
 - **Retest result:** 29 Nov 2026, 08.43–08.45 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman login/OTP tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 - **Retest result:** 30 Nov 2026, 08.42–08.50 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman login/OTP tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
+- **Retest result:** 1 Des 2026, 08.42–08.55 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman login/OTP tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 
 ---
 
@@ -104,6 +107,7 @@
 - **Retest result:** 28 Nov 2026, 08.46 WIB — keranjang awal kosong; tambah qty 1 → popup "Berhasil Ditambahkan" tanpa pemberitahuan; keranjang Qty 10, Subtotal Rp 35.000, Total Rp 35.000. Status tetap Open.
 - **Retest result:** 29 Nov 2026, 08.43–08.45 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail/keranjang tidak bisa dibuka, tidak ada item ditambahkan, tidak ada putusan baru hari ini. Keranjang ditinggalkan kosong/tidak disentuh. Status tetap Open.
 - **Retest result:** 30 Nov 2026, 08.42–08.50 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail/keranjang tidak bisa dibuka, tidak ada item ditambahkan, tidak ada putusan baru hari ini. Keranjang ditinggalkan kosong/tidak disentuh. Status tetap Open.
+- **Retest result:** 1 Des 2026, 08.42–08.55 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail/keranjang tidak bisa dibuka, tidak ada item ditambahkan, tidak ada putusan baru hari ini. Keranjang ditinggalkan kosong/tidak disentuh. Status tetap Open.
 
 ---
 
@@ -130,6 +134,7 @@
 - **Retest result:** 28 Nov 2026, 08.46–08.47 WIB — setelah hapus tanpa reload, daftar keranjang, ringkasan (Subtotal/Total Rp 35.000 + tombol 'Lanjut ke Pembayaran'), panel mini-keranjang, dan badge 1 masih menampilkan item; sesaat kemudian area utama kosong dan badge 0, tetapi panel mini-keranjang MASIH menampilkan Wingko Qty.10 x3,500; setelah reload keranjang kosong di semua tempat. Status tetap Open.
 - **Retest result:** 29 Nov 2026, 08.43–08.45 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman keranjang tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 - **Retest result:** 30 Nov 2026, 08.42–08.50 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman keranjang tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
+- **Retest result:** 1 Des 2026, 08.42–08.55 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman keranjang tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 
 ---
 
@@ -156,6 +161,7 @@
 - **Retest result:** 28 Nov 2026, 08.46 WIB — harga detail tetap '3,500' tanpa 'Rp' (bukti: step-04-retest-detail-wingko-2026-11-28.png; Dilihat 65 kali, 67 kali pada tangkapan Microlink sesudahnya). Status tetap Open.
 - **Retest result:** 29 Nov 2026, 08.43–08.45 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 - **Retest result:** 30 Nov 2026, 08.42–08.50 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
+- **Retest result:** 1 Des 2026, 08.42–08.55 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman detail tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 
 ---
 
@@ -181,4 +187,5 @@
 - **Retest result:** 28 Nov 2026, 08.47 WIB — dicek SAAT LOGIN sebagai ramanitiak: Daftar Produk tetap tidak ada di /k/ojek (hanya Instant/Regular, Nama, No. WA, Alamat Jemput/Tujuan, Hitung Ongkir, Catatan, "Pesan Sekarang", "History Pemesanan — Belum ada history"). Formulir tidak diisi/dikirim. Status tetap Open.
 - **Retest result:** 29 Nov 2026, 08.43–08.45 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 - **Retest result:** 30 Nov 2026, 08.42–08.50 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
+- **Retest result:** 1 Des 2026, 08.42–08.55 WIB — BLOCKED oleh IDB-BUG-007 (homepage 403): halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. Status tetap Open.
 - **Catatan:** Precondition IDB-BB-015 perlu ditinjau — bukan soal login.
