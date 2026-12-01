@@ -40,3 +40,9 @@ Catatan: halaman /k/ojek saat login tidak bisa di-capture jadi PNG lewat Microli
 - **Re-check 29 Nov 2026, 08.43–08.45 WIB:** BLOCKED oleh IDB-BUG-007 — homepage masih `403 Forbidden` di browser Chrome tester; halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. IDB-BUG-006 tetap Open. Formulir tidak diisi/dikirim.
 - **Re-check 30 Nov 2026, 08.42–08.50 WIB:** BLOCKED oleh IDB-BUG-007 — homepage masih `403 Forbidden` di browser Chrome tester (08.44 WIB); halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. IDB-BUG-006 tetap Open. Formulir tidak diisi/dikirim.
 - **Re-check 1 Des 2026, 08.42–08.55 WIB:** BLOCKED oleh IDB-BUG-007 — homepage masih `403 Forbidden` di browser Chrome tester (08.43 WIB); halaman /k/ojek tidak bisa dibuka, tidak ada putusan baru hari ini. IDB-BUG-006 tetap Open. Formulir tidak diisi/dikirim.
+
+## Retest sore 1 Des 2026, 21:14–21:17 WIB (sebagai tamu)
+
+Halaman /k/ojek hanya menampilkan formulir kurir (Instant/Regular, Nama, No. WhatsApp, Alamat Jemput/Tujuan, Hitung Ongkir, Catatan, Pesan Sekarang) dan History kosong; tidak ada bagian "Daftar Produk" maupun kolom nama produk/jumlah. IDB-BUG-006 tetap Open.
+
+Bukti: step-02-tanpa-daftar-produk-2026-12-01.png (tangkapan halaman dari cloud browser, dikonversi dari PDF).
