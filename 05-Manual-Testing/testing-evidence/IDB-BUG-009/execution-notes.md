@@ -1,0 +1,39 @@
+# Execution Notes — IDB-BUG-009 (Notifikasi login akun belum terdaftar)
+
+**Tanggal:** Selasa, 1 Des 2026, ~18:00–18:03 WIB (11:00–11:03 UTC)
+**Tester:** raouy (pengujian lewat Chrome Extension di Windows)
+**Terkait:** IDB-BB-006 (Authentication), `03-QA-Planning/metode-pengetesan.md` (black-box), FLOW-04 di `04-Test-Cases/test-flows.md`
+
+## Langkah yang dijalankan
+
+1. Buka https://idbotani.com/auth/login (tab Masuk).
+2. Isi field "Email / No. Handphone" dengan qa-unregistered-test@example.com
+   (alamat email dummy yang jelas belum terdaftar).
+3. Klik tombol "Masuk".
+
+## Hasil
+
+- Notifikasi muncul seketika bersamaan dengan muat ulang halaman dan bersifat persisten
+  (masih terlihat setelah 10+ detik, bukan toast yang hilang sendiri).
+- Teks persisnya: **"Gagal! Akun tidak ditemukan didatabase!"**
+- Halaman otomatis beralih ke tab Daftar (formulir "Ayo Gabung dan Daftar Sekarang juga!"),
+  tetapi tidak ada tautan atau ajakan eksplisit di dalam notifikasi itu sendiri.
+
+## Penilaian QA (sisi user)
+
+1. **User enumeration** — pesan mengungkapkan bahwa email tersebut tidak terdaftar, sehingga
+   penyerang dapat mengecek apakah suatu email punya akun di situs ini. Sebaiknya gunakan
+   pesan generik yang sama untuk semua kegagalan login.
+2. **Penulisan** — "didatabase" tanpa spasi; "Gagal!" bernada kasar dan tidak informatif.
+3. **Arahan** — tidak ada tautan "Daftar di sini" atau arahan eksplisit di dalam pesan;
+   pengguna hanya diarahkan secara implisit lewat perpindahan tab.
+
+## Saran perbaikan
+
+Ganti dengan pesan netral, mis. "Email/nomor atau kode OTP salah. Silakan coba lagi atau
+daftar akun baru." beserta tautan langsung ke pendaftaran, dan perbaiki ejaan/spasi.
+
+## Screenshot
+
+- Belum tersedia pada run ini — bukti berupa catatan eksekusi ini dan teks notifikasi
+  persis di atas. Screenshot notifikasi dapat ditambahkan pada retest berikutnya.
