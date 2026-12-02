@@ -33,5 +33,7 @@
 | IDB-BUG-004 | IDB-BB-007 | 05-Manual-Testing/testing-evidence/IDB-BB-007/step-03-retest-hapus-keranjang-2026-12-01.png | Ringkasan basi setelah hapus (file me-render ulang: keranjang kosong), retest sore 1 Des 2026 |
 | IDB-BUG-005 | IDB-BB-005 | 05-Manual-Testing/testing-evidence/IDB-BB-005/step-03-retest-detail-wingko-2026-12-01.png | Harga "3,500" tanpa "Rp", retest sore 1 Des 2026 |
 | IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/step-02-tanpa-daftar-produk-2026-12-01.png | Halaman /k/ojek tanpa Daftar Produk, retest sore 1 Des 2026 |
+| IDB-BUG-005 | IDB-BB-005 | 05-Manual-Testing/testing-evidence/IDB-BB-005/step-03-retest-detail-wingko-2026-12-02.png | Harga "3,500" tanpa "Rp" (Dilihat 85 kali), retest 2 Des 2026 |
+| IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/step-02-tanpa-daftar-produk-2026-12-02.png | Halaman /k/ojek tanpa Daftar Produk (Microlink tampilan tamu; re-check saat login 2 Des 2026) |
 
 Evidence disimpan di `05-Manual-Testing/testing-evidence/` dan dirujuk dari bug report.
