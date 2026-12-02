@@ -30,3 +30,9 @@
 IDB-BUG-003 masih reproduksi: Wingko ditambah dengan Quantity 1, di keranjang menjadi "Qty. 10 x Rp 3.500", Subtotal/Total Rp 35.000; modal hanya "Berhasil Ditambahkan" tanpa pemberitahuan kenaikan jumlah. Terjadi pada 3 pengulangan. Produk mencantumkan "Minimal Order 10 Pc" dan "Stok 10 Pc". Bukti: step-02-retest-keranjang-qty-2026-12-01.png.
 
 IDB-BUG-004 masih reproduksi: setelah item dihapus (tombol ×) tanpa reload, baris item hilang dan lencana keranjang 0, tetapi panel ringkasan kanan masih menampilkan "Subtotal Rp 35.000", "Total 35.000" beserta tombol "Lanjut ke Pembayaran" (terlihat di tangkapan langsung sesaat setelah hapus). Terjadi pada 3 pengulangan. Catatan: file PDF yang diekspor beberapa detik kemudian me-render ulang halaman sehingga menampilkan keranjang kosong — keadaan basi terdokumentasi di teks ini, bukan di file gambar. Bukti: step-03-retest-hapus-keranjang-2026-12-01.png. Keranjang dikembalikan kosong.
+
+## Retest 2 Des 2026, 08.46–08.48 WIB (saat login)
+
+IDB-BUG-003 masih reproduksi: Wingko ditambah dengan Quantity 1, di keranjang menjadi "Qty. 10 x Rp 3.500", Subtotal Rp 35.000, Total 35.000 — tanpa pemberitahuan kenaikan jumlah. IDB-BUG-004 masih reproduksi: setelah item dihapus (tombol ×) tanpa reload, baris item hilang dan lencana keranjang 0, tetapi panel ringkasan kanan masih menampilkan "Subtotal Rp 35.000", "Total 35.000" beserta tombol "Lanjut ke Pembayaran", dan mini-keranjang masih menampilkan Wingko Qty. 10 x 3,500. Setelah reload, keranjang terkonfirmasi KOSONG dan ditinggalkan kosong. Tidak ada checkout, pesanan, atau pembayaran.
+
+Catatan: halaman keranjang butuh login sehingga tidak bisa di-capture jadi PNG lewat Microlink; tugas browser juga tidak dapat menyimpan tangkapan layar sebagai file — bukti PNG retest keranjang hari ini tidak ada; hasil dicatat di notes ini.
