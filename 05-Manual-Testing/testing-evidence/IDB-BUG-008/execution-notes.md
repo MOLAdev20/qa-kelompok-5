@@ -1,7 +1,9 @@
 # Execution Notes — IDB-BUG-008 (SSO Google)
 
 **Tanggal:** Selasa, 1 Des 2026, ~18:00–18:03 WIB (11:00–11:03 UTC)
+
 **Tester:** raouy (pengujian lewat Chrome Extension di Windows; akun Google dipilih sendiri oleh pengguna)
+
 **Terkait:** IDB-BB-006 (Authentication), `03-QA-Planning/metode-pengetesan.md` (black-box), FLOW-04 di `04-Test-Cases/test-flows.md`
 
 ## Konteks
@@ -33,6 +35,10 @@ oleh pengguna sendiri (akun Fabian Jsn, fabianjsn@gmail.com) dan alur SSO gagal 
   callback/redirect ke idbotani.com; kemungkinan konfigurasi callback/referral
   "google_login" di sisi server (perlu diverifikasi pengembang).
 - Tidak ada pesanan, pembayaran, atau perubahan data akun selama pengujian.
+
+## Retest 2 Des 2026, 08.48 WIB
+
+Tombol Google diklik lagi dari halaman login; pemilih akun Google terbuka ("Choose an account to continue to idbotani.com", redirect_uri https://idbotani.com/google_login). Berhenti di pemilih akun — tidak ada akun yang dipilih, sesuai batasan (butuh klik pengguna). Callback SSO belum teruji ulang hari ini. IDB-BUG-008 tetap Open.
 
 ## Screenshot
 
