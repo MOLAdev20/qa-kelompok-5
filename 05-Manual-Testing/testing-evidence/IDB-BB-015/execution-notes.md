@@ -46,3 +46,11 @@ Catatan: halaman /k/ojek saat login tidak bisa di-capture jadi PNG lewat Microli
 Halaman /k/ojek hanya menampilkan formulir kurir (Instant/Regular, Nama, No. WhatsApp, Alamat Jemput/Tujuan, Hitung Ongkir, Catatan, Pesan Sekarang) dan History kosong; tidak ada bagian "Daftar Produk" maupun kolom nama produk/jumlah. IDB-BUG-006 tetap Open.
 
 Bukti: step-02-tanpa-daftar-produk-2026-12-01.png (tangkapan halaman dari cloud browser, dikonversi dari PDF).
+
+## Re-check saat login — 2 Desember 2026, 08.48 WIB
+
+Login sebagai ramanitiak, buka https://idbotani.com/k/ojek. Halaman "Pesan Layanan Kurir" hanya berisi tombol Instant/Regular, field Nama lengkap (terisi otomatis ramanitiak), No. WhatsApp, Alamat Jemput ("Pakai Lokasi Saya"), Alamat Tujuan ("Tukar"), tombol "Hitung Ongkir", "Catatan (opsional)", tombol "Pesan Sekarang", dan "History Pemesanan — Belum ada history pemesanan."
+
+TETAP TIDAK ADA bagian "Daftar Produk" maupun field nama produk/qty — meski sudah login. IDB-BUG-006 tetap Open; login bukan penyebab. Formulir tidak diisi dan tidak dikirim.
+
+Bukti: step-02-tanpa-daftar-produk-2026-12-02.png (tangkapan Microlink tampilan tamu, 2 Des 2026 — tampilan saat login yang sama diverifikasi langsung di browser tanpa file PNG tersimpan).
