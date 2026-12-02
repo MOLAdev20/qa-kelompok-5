@@ -1,7 +1,9 @@
 # Execution Notes — IDB-BUG-009 (Notifikasi login akun belum terdaftar)
 
 **Tanggal:** Selasa, 1 Des 2026, ~18:00–18:03 WIB (11:00–11:03 UTC)
+
 **Tester:** raouy (pengujian lewat Chrome Extension di Windows)
+
 **Terkait:** IDB-BB-006 (Authentication), `03-QA-Planning/metode-pengetesan.md` (black-box), FLOW-04 di `04-Test-Cases/test-flows.md`
 
 ## Langkah yang dijalankan
@@ -32,6 +34,10 @@
 
 Ganti dengan pesan netral, mis. "Email/nomor atau kode OTP salah. Silakan coba lagi atau
 daftar akun baru." beserta tautan langsung ke pendaftaran, dan perbaiki ejaan/spasi.
+
+## Retest 2 Des 2026, 08.48 WIB
+
+Login dengan qa-tidak-terdaftar-2026@example.com menampilkan lagi notifikasi merah "Gagal! Akun tidak ditemukan didatabase!" dan tidak ada proses lanjutan. IDB-BUG-009 tetap Open.
 
 ## Screenshot
 
