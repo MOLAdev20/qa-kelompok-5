@@ -14,6 +14,7 @@
 - **Retest:** Selasa, 1 Desember 2026, 08:42–08:55 WIB — BLOCKED oleh IDB-BUG-007: homepage masih `403 Forbidden` di browser Chrome tester (08.43 WIB) dan via curl, jadi retest IDB-BUG-001 s.d. 006 tidak bisa dijalankan hari ini — status keenamnya tetap Open tanpa putusan baru. Lupa Password: tidak ada permintaan reset baru (halaman tidak bisa dibuka); email reset tidak dicek ulang karena tidak ada permintaan baru. Google Login: masih pending, tidak ada tab pemilih akun terbuka. Re-check IDB-BB-015: tidak bisa dijalankan. Lihat log 1 Des.
 - **Retest:** Selasa, 1 Desember 2026, 21:14–21:17 WIB (sore, sebagai tamu) — situs pulih (homepage 200; BUG-007 Fixed, sudah dikonfirmasi Fabian 17:57 WIB dan terverifikasi ulang sebagai tamu 21:14 WIB). Retest tamu: BUG-003, 004, 005, 006 masih reproduksi, tetap Open. BUG-001, 002, Lupa Password, Google Login tidak ter-retest sore ini (butuh login; percobaan login menunggu email di kartu, tugas berakhir tanpa login). Lihat log 1 Des sore.
 - **Retest:** Rabu, 2 Desember 2026, 08:44–08:49 WIB — situs normal (homepage, detail Wingko, /k/ojek, halaman OTP semua HTTP 200). Login sebagai ramanitiak berhasil 2 kali lewat kode yang tampil di halaman OTP: BUG-001, 002 masih reproduksi; BUG-003, 004, 005, 006, 009 masih reproduksi, tetap Open. BUG-008 tetap Open — pemilih akun Google terbuka, tidak ada akun yang dipilih (pending klik pengguna). Lupa Password: permintaan reset dikirim lagi ("Permintaan terkirim!, Cek email anda"); kedatangan email reset di Gmail BELUM TERVERIFIKASI — masuk Gmail terhalang kata sandi Google (tidak ada login tersimpan; tab halaman kata sandi dibiarkan terbuka, menunggu pengguna). Keranjang ditinggalkan kosong. Lihat log 2 Des.
+- **Temuan baru:** Rabu, 2 Desember 2026, ~23:47–23:48 WIB — raouy (akun fabianjsn) menemukan IDB-BUG-010: formulir Data Bank (menu Members) bisa menyimpan rekening tanpa nomor rekening dan atas nama — tidak ada tanda wajib, tidak ada atribut required, tidak ada pesan validasi maupun pesan sukses; record tidak lengkap tersimpan dan tampil sebagai "-" / "-" setelah reload. Test case baru IDB-BB-019 (area Data Bank belum tercakup IDB-BB-001 s.d. 018).
 
 ## Ringkasan
 
@@ -28,10 +29,13 @@
 | IDB-BUG-007 | Homepage mengembalikan 403 Forbidden, situs tidak bisa diakses | Critical | P1 | Smoke test | Fixed |
 | IDB-BUG-008 | Daftar/masuk via SSO Google gagal di callback ("Referral google_login Tidak ditemukan") | High | P2 | IDB-BB-006 | Open |
 | IDB-BUG-009 | Login dengan akun belum terdaftar: notifikasi "Gagal! Akun tidak ditemukan didatabase!" | Medium | P3 | IDB-BB-006 | Open |
+| IDB-BUG-010 | Data Bank bisa disimpan tanpa nomor rekening dan atas nama (tidak ada validasi field wajib) | High | P2 | IDB-BB-019 | Open |
 
 > IDB-BUG-007 dilaporkan terpisah di `07-Bug-Reports/IDB-BUG-007-homepage-403-forbidden.md` (pelapor raouy, 28 Nov 2026 10:14 WIB); retest 29 Nov 2026: masih reproduksi; retest 30 Nov 2026: masih reproduksi (hari ke-3); retest 1 Des 2026 pagi: masih reproduksi (hari ke-4); retest 1 Des 2026 sore (17.57–17.58 WIB via curl, ~18.00–18.03 WIB di browser): homepage PULIH, HTTP 200, beranda tampil normal — status diubah ke Fixed, Issue #1 ditutup kembali dengan komentar retest.
 >
 > IDB-BUG-008 dan IDB-BUG-009 dilaporkan terpisah di `07-Bug-Reports/IDB-BUG-008-google-sso-callback-gagal.md` dan `07-Bug-Reports/IDB-BUG-009-login-akun-tidak-ditemukan.md` (pelapor raouy, 1 Des 2026 ~18:00 WIB, pengujian login setelah situs pulih dari 403).
+>
+> IDB-BUG-010 dilaporkan terpisah di `07-Bug-Reports/IDB-BUG-010-data-bank-tanpa-validasi-field-wajib.md` (pelapor raouy, 2 Des 2026 ~23:47 WIB, pengujian black-box validasi formulir Data Bank — test case baru IDB-BB-019).
 
 ---
 
@@ -250,3 +254,23 @@
 - **Status:** Open
 - **Retest result:** 1 Des 2026, ~18:13–18:17 WIB — direproduksi ulang di browser: login dengan qa-unregistered-test@example.com menampilkan lagi notifikasi "Gagal! Akun tidak ditemukan didatabase!" (persisten, halaman beralih ke tab Daftar). Status tetap Open.
 - **Retest result:** 2 Des 2026, 08.48 WIB — login dengan qa-tidak-terdaftar-2026@example.com menampilkan lagi notifikasi merah "Gagal! Akun tidak ditemukan didatabase!" dan tidak ada proses lanjutan. Status tetap Open.
+
+## IDB-BUG-010 — Data Bank bisa disimpan tanpa nomor rekening dan atas nama (tidak ada validasi field wajib)
+
+- **Bug ID:** IDB-BUG-010
+- **Title:** Data Bank bisa disimpan tanpa nomor rekening dan atas nama (tidak ada validasi field wajib)
+- **Related Test Case ID:** IDB-BB-019
+- **Environment / browser / device:** https://idbotani.com/ (live), Chrome Extension di Windows (device browser), 2 Des 2026 ~23:47–23:48 WIB
+- **Steps to reproduce:**
+  1. Buka https://idbotani.com/members/edit_rekening_bank/41 (record Bank Mandiri yang sudah ada).
+  2. Pastikan "Nama Bank" terpilih "Bank Mandiri"; biarkan "No Rekening" dan "Atas Nama" KOSONG.
+  3. Klik tombol "Simpan Perubahan".
+  4. Muat ulang halaman https://idbotani.com/members/rekening_bank dan periksa record yang tampil.
+- **Expected result:** Formulir ditolak saat "No Rekening" dan "Atas Nama" kosong — minimal pesan validasi inline pada field yang kosong, dan data tidak tersimpan.
+- **Actual result:** Tidak ada pesan error/validasi dan tidak ada pesan sukses; halaman redirect ke daftar dan menampilkan "No Rekening: -", "Atas Nama: -". Setelah reload record tidak lengkap tetap tampil — tersimpan di server. Tidak ada tanda wajib (*) dan tidak ada atribut required pada ketiga field.
+- **Severity:** High
+- **Priority:** P2
+- **Evidence path:** `05-Manual-Testing/testing-evidence/IDB-BUG-010/step-01-data-bank-tanpa-validasi-2026-12-02.png`, `05-Manual-Testing/testing-evidence/IDB-BUG-010/execution-notes.md`
+- **Reporter / date:** raouy / 2 Des 2026
+- **Status:** Open
+- **Retest result:** —
