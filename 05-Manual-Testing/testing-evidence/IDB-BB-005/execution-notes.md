@@ -22,3 +22,9 @@
 Harga utama Wingko masih "3,500" tanpa awalan "Rp" (di bawahnya "Minimal Order 10 Pc"); produk terkait di bawahnya justru sudah memakai "Rp 3.500". IDB-BUG-005 tetap Open.
 
 Bukti: step-03-retest-detail-wingko-2026-12-01.png (tangkapan halaman dari cloud browser, dikonversi dari PDF).
+
+## Retest 2 Des 2026, 08.47 WIB
+
+Harga utama Wingko masih "3,500" tanpa awalan "Rp" (di bawahnya "Minimal Order 10 Pc"); produk terkait di bawahnya justru sudah memakai "Rp 3.500". IDB-BUG-005 tetap Open.
+
+Bukti: step-03-retest-detail-wingko-2026-12-02.png (tangkapan Microlink; "Dilihat 85 kali").
