@@ -43,3 +43,7 @@ Login dengan qa-tidak-terdaftar-2026@example.com menampilkan lagi notifikasi mer
 
 - Belum tersedia pada run ini — bukti berupa catatan eksekusi ini dan teks notifikasi
   persis di atas. Screenshot notifikasi dapat ditambahkan pada retest berikutnya.
+
+## Retest 3 Des 2026, 08.44–08.45 WIB
+
+Login dengan qa-tidak-terdaftar-2026@example.com menampilkan lagi notifikasi merah muda "Gagal! Akun tidak ditemukan didatabase!" (termasuk ejaan "didatabase") dan tidak ada proses lanjutan. IDB-BUG-009 tetap Open.
