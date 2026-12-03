@@ -35,7 +35,7 @@
 | IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/step-02-tanpa-daftar-produk-2026-12-01.png | Halaman /k/ojek tanpa Daftar Produk, retest sore 1 Des 2026 |
 | IDB-BUG-005 | IDB-BB-005 | 05-Manual-Testing/testing-evidence/IDB-BB-005/step-03-retest-detail-wingko-2026-12-02.png | Harga "3,500" tanpa "Rp" (Dilihat 85 kali), retest 2 Des 2026 |
 | IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/step-02-tanpa-daftar-produk-2026-12-02.png | Halaman /k/ojek tanpa Daftar Produk (Microlink tampilan tamu; re-check saat login 2 Des 2026) |
+| IDB-BUG-005 | IDB-BB-005 | 05-Manual-Testing/testing-evidence/IDB-BB-005/step-03-retest-detail-wingko-2026-12-03.png | Harga "3,500" tanpa "Rp" (Dilihat 91 kali live; tangkapan Microlink 85 kali), retest 3 Des 2026 |
+| IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/step-02-tanpa-daftar-produk-2026-12-03.png | Halaman /k/ojek tanpa Daftar Produk (Microlink tampilan tamu; re-check saat login 3 Des 2026) |
 
 Evidence disimpan di `05-Manual-Testing/testing-evidence/` dan dirujuk dari bug report.
-| IDB-BUG-010 | IDB-BB-019 | 07-Bug-Reports/IDB-BUG-010-data-bank-tanpa-validasi-field-wajib.md | Data Bank tersimpan tanpa nomor rekening dan atas nama, 2 Des 2026 |
-| IDB-BUG-010 | IDB-BB-019 | 05-Manual-Testing/testing-evidence/IDB-BUG-010/step-01-data-bank-tanpa-validasi-2026-12-02.png | Daftar Rekening Bank: Bank Mandiri "-" / "-" dan Allo Bank "1234567890" / "-", 2 Des 2026 |
