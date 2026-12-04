@@ -70,3 +70,12 @@ Login sebagai ramanitiak, buka https://idbotani.com/k/ojek. Halaman "Pesan Layan
 TETAP TIDAK ADA bagian "Daftar Produk" maupun field nama produk/qty — meski sudah login. IDB-BUG-006 tetap Open; login bukan penyebab. Formulir tidak diisi dan tidak dikirim.
 
 Bukti: step-02-tanpa-daftar-produk-2026-12-04.png (tangkapan Microlink tampilan tamu, 4 Des 2026 — tampilan saat login yang sama diverifikasi langsung di browser tanpa file PNG tersimpan).
+
+## Konfirmasi kode live — 4 Desember 2026, 11.06 WIB
+
+Inspeksi HTML live `https://idbotani.com/k/ojek` (HTTP 200, 199.545 byte, curl dari VM) — konfirmasi ulang cek 3 Des 2026 ~11.08 WIB, situs kini stabil 200 (sebelumnya 404 pada 28–29 Nov, 403 pada pagi 3 Des):
+
+- `<select id="kurirJenis">` hanya berisi `Pilih jenis kurir`, `Instant` (value 1), `Regular` (value 2). Tidak ada opsi Delivery/Belanja, baik sebagai option maupun tombol layanan (hanya `data-id='1'` Instant dan `data-id='2'` Regular).
+- Opsi ditulis statis di HTML, bukan diisi via AJAX. Fungsi `isDeliveryBelanjaType()` memeriksa teks option terpilih mengandung 'delivery'/'belanja' — dengan hanya Instant/Regular, fungsi ini tidak pernah bisa true, jadi `#kurirProdukWrap` (Daftar Produk) tidak pernah bisa tampil.
+- Kesimpulan: IDB-BB-015 tetap FAIL, IDB-BUG-006 tetap Open — kini terkonfirmasi sebagai defect nyata (jenis layanan pemicu Daftar Produk hilang dari formulir), bukan precondition test case yang kurang dan bukan soal login (Rama saat login 27–28 Nov dan 2–4 Des juga hanya melihat Instant/Regular). Test case tetap 15 PASS / 1 FAIL / 2 BLOCKED dari 18; bug: 9 Open (IDB-BUG-001–006, 008–010), 1 Fixed (IDB-BUG-007). Draf koreksi §5 di `workspace/idb-bb-015-retest-2026-12-03.md` (BUG-006 → Closed — Not a Bug, IDB-BB-015 → PASS) tetap DIBATALKAN.
+- Screenshot Chrome Fachriz tidak lagi menjadi penentu — bukti kode statis ini sudah cukup; screenshot hanya koroborasi bila sempat diambil.
