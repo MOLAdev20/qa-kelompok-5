@@ -1,7 +1,8 @@
 # Flow Pengetesan — IdBotani
 
-**Status:** 28 Nov 2026. Sepuluh flow end-to-end di bawah ini disusun dari `test-cases.csv`
-(IDB-BB-001 s.d. 018) dan hasil eksekusi manual 25–28 Nov 2026 di `05-Manual-Testing/`.
+**Status:** 4 Desember 2026 (diperbarui dari versi 28 Nov 2026). Sepuluh flow end-to-end di bawah ini
+disusun dari `test-cases.csv` (IDB-BB-001 s.d. 018) dan hasil eksekusi manual serta retest harian
+25 Nov – 4 Des 2026 di `05-Manual-Testing/`.
 Metode: black-box (lihat `03-QA-Planning/metode-pengetesan.md`); acuan standar
 ISO/IEC/IEEE 29119-1:2022, 29119-2:2021, dan ISO/IEC 25010:2023 di
 `02-Standards-References/`.
@@ -27,18 +28,18 @@ flowchart LR
 
 ## Ringkasan 10 flow
 
-| Flow | Alur | Test case | Status per 28 Nov 2026 |
+| Flow | Alur | Test case | Status per 4 Des 2026 |
 | --- | --- | --- | --- |
-| FLOW-01 | Beranda & navigasi | IDB-BB-001, IDB-BB-002 | PASS (25 Nov); **tertahan 28 Nov** — homepage 403 (IDB-BUG-007) |
+| FLOW-01 | Beranda & navigasi | IDB-BB-001, IDB-BB-002 | PASS (25 Nov); sempat tertahan 28 Nov–1 Des karena IDB-BUG-007, pulih dan kini **Fixed** |
 | FLOW-02 | Pencarian produk | IDB-BB-003, IDB-BB-004 | PASS |
-| FLOW-03 | Detail produk | IDB-BB-005 | PASS (temuan IDB-BUG-005) |
-| FLOW-04 | Autentikasi & akun | IDB-BB-006 | PASS (temuan IDB-BUG-001, IDB-BUG-002; Google Login PENDING) |
+| FLOW-03 | Detail produk | IDB-BB-005 | PASS (temuan IDB-BUG-005, masih reproduksi) |
+| FLOW-04 | Autentikasi & akun | IDB-BB-006 | PASS (temuan IDB-BUG-001, IDB-BUG-002, IDB-BUG-008, IDB-BUG-009) |
 | FLOW-05 | Keranjang belanja | IDB-BB-007 | PASS (temuan IDB-BUG-003, IDB-BUG-004) |
 | FLOW-06 | Pesanan / checkout | IDB-BB-008 | **BLOCKED** — butuh sandbox & akun uji |
 | FLOW-07 | Pelacakan pesanan | IDB-BB-009 | **BLOCKED** — butuh pesanan uji |
-| FLOW-08 | Layanan OJEK | IDB-BB-011 s.d. IDB-BB-017 | PASS, kecuali IDB-BB-015 **FAIL** (IDB-BUG-006) |
+| FLOW-08 | Layanan OJEK | IDB-BB-011 s.d. IDB-BB-017 | PASS, kecuali IDB-BB-015 **FAIL** (IDB-BUG-006, defect terkonfirmasi) |
 | FLOW-09 | Responsivitas & UI/UX | IDB-BB-010, IDB-BB-018 | PASS |
-| FLOW-10 | Regression / retest harian | Semua (selective) | Berjalan harian; 28 Nov: 0 Fixed, 6 bug tetap Open |
+| FLOW-10 | Regression / retest harian | Semua (selective) | Berjalan 25 Nov–4 Des; per 4 Des: **9 Open, 1 Fixed** |
 
 ---
 
@@ -55,8 +56,9 @@ flowchart LR
 
 **Evidence:** `05-Manual-Testing/testing-evidence/IDB-BB-001/`, `IDB-BB-002/`.
 **Status:** PASS (25 Nov 2026).
-> **Catatan 28 Nov 2026:** flow ini **tertahan** — homepage mengembalikan `403 Forbidden`
-> (IDB-BUG-007, Critical/P1). Jalankan ulang setelah layanan pulih.
+> **Catatan insiden 28 Nov – 1 Des 2026:** flow ini sempat **tertahan** karena homepage
+> mengembalikan `403 Forbidden` (IDB-BUG-007, Critical/P1). Situs pulih 1 Des 2026 17:57 WIB,
+> retest tamu 21:14 WIB berhasil, dan BUG-007 dinyatakan **Fixed**. Flow dapat dijalankan kembali.
 
 ## FLOW-02 — Pencarian Produk
 
@@ -87,7 +89,7 @@ dan benar.
 **Evidence:** `05-Manual-Testing/testing-evidence/IDB-BB-005/`.
 **Status:** PASS — dengan temuan **IDB-BUG-005**: harga detail tertulis `3.500` tanpa
 awalan "Rp" (di daftar produk tertulis "Rp 3.500"); masih reproduksi pada retest
-26, 27, dan 28 Nov 2026.
+26–28 Nov serta 1–4 Des 2026 (per 4 Des: "3,500" tanpa "Rp").
 
 ## FLOW-04 — Autentikasi & Akun
 
@@ -111,9 +113,12 @@ ekspektasi.
   klik "Proses Token" membuat verifikasi berhasil tanpa kode dari channel resmi.
 - Lupa Password: permintaan reset terkirim, tetapi email reset yang diminta 27 Nov
   08.47 WIB **tidak ditemukan** di Gmail setelah ~24 jam — keterlambatan tersingkir,
-  mendukung IDB-BUG-001.
-- Google Login: **PENDING** — pemilih akun sudah tertutup; butuh klik pengguna
-  untuk memilih akun secara sadar.
+  mendukung IDB-BUG-001. Sejak 2 Des, permintaan reset dikirim ulang setiap hari tetapi
+  kedatangan email **belum terverifikasi** (masuk Gmail terhalang kata sandi).
+- Google Login: **BUG-008** (High/P2) — SSO berhasil sampai layar persetujuan Google,
+  lalu gagal di callback dengan pesan "Referral google_login Tidak ditemukan".
+- Login dengan akun belum terdaftar: **BUG-009** (Medium/P3) — pesan
+  "Gagal! Akun tidak ditemukan didatabase!" membocorkan keberadaan akun.
 
 ## FLOW-05 — Keranjang Belanja
 
@@ -183,11 +188,11 @@ di situs live. Jangan jalankan flow ini di production.
 **Status:** PASS, kecuali IDB-BB-015 **FAIL** — temuan **IDB-BUG-006**: bagian
 "Daftar Produk" maupun field nama produk/qty tidak ada di halaman, baik sebagai
 tamu maupun saat login.
-> **Perbaikan precondition (temuan 28 Nov, perlu verifikasi browser):** elemen
-> `#kurirProdukWrap` ("Daftar Produk") ada di DOM dan hanya tampil bila jenis
-> layanan kurir **Delivery/Belanja** dipilih. Sebelum mengulang langkah 5, pilih
-> dulu jenis layanan tersebut, screenshot hasilnya, lalu perbarui precondition
-> IDB-BB-015 di `test-cases.csv`. Jangan langsung menutup BUG-006 tanpa bukti.
+> **Akar masalah terkonfirmasi (4 Des 2026):** inspeksi HTML live `/k/ojek` menunjukkan
+> `<select id="kurirJenis">` hanya berisi `Pilih jenis kurir`, `Instant`, dan `Regular` —
+> opsi **Delivery/Belanja** tidak ada, sehingga `isDeliveryBelanjaType()` tidak pernah true
+> dan `#kurirProdukWrap` tidak pernah tampil. Karena itu IDB-BB-015 tetap FAIL dan
+> IDB-BUG-006 tetap Open; ini defect nyata, bukan precondition test case yang kurang.
 >
 > **Catatan ongkir:** pada jarak 0,09 km ongkir tampil Rp 0 untuk Instant maupun
 > Regular — perlu verifikasi apakah tarif benar atau kesalahan perhitungan.
@@ -224,8 +229,10 @@ yang sudah ada — selective regression sesuai `06-Automation-Testing/regression
 | 3 | Catat hasil di `05-Manual-Testing/test-execution-log-YYYY-MM-DD.md` | Log harian lengkap dengan evidence |
 | 4 | Perbarui ringkasan metrik, `Bug_Report_Idbotani.md`, dan `evidence-index.md` | Angka dan status konsisten di semua dokumen |
 
-**Status:** berjalan harian 25–28 Nov 2026. Retest 28 Nov 2026 (08.43–08.48 WIB):
-**0 Fixed, 6 bug tetap Open** (IDB-BUG-001 s.d. 006 masih reproduksi).
+**Status:** berjalan harian 25 Nov – 4 Des 2026 (11 log eksekusi). Retest 29–30 Nov dan
+1 Des pagi **terblokir** insiden IDB-BUG-007 (homepage 403). Retest sore 1 Des:
+IDB-BUG-007 **Fixed**; IDB-BUG-003/004/005/006 tetap Open. Per 4 Des 2026:
+**9 bug Open** (IDB-BUG-001–006, 008–010) dan **1 Fixed** (IDB-BUG-007).
 **Jangan jalankan** IDB-BB-008/009 — tetap BLOCKED.
 
 ## Batasan

@@ -31,10 +31,13 @@
 | IDB-BUG-007 | Homepage mengembalikan 403 Forbidden, situs tidak bisa diakses | Critical | P1 | Smoke test | Fixed |
 | IDB-BUG-008 | Daftar/masuk via SSO Google gagal di callback ("Referral google_login Tidak ditemukan") | High | P2 | IDB-BB-006 | Open |
 | IDB-BUG-009 | Login dengan akun belum terdaftar: notifikasi "Gagal! Akun tidak ditemukan didatabase!" | Medium | P3 | IDB-BB-006 | Open |
+| IDB-BUG-010 | Data Bank bisa disimpan tanpa nomor rekening dan atas nama | High | P2 | IDB-BB-019 | Open |
 
 > IDB-BUG-007 dilaporkan terpisah di `07-Bug-Reports/IDB-BUG-007-homepage-403-forbidden.md` (pelapor raouy, 28 Nov 2026 10:14 WIB); retest 29 Nov 2026: masih reproduksi; retest 30 Nov 2026: masih reproduksi (hari ke-3); retest 1 Des 2026 pagi: masih reproduksi (hari ke-4); retest 1 Des 2026 sore (17.57–17.58 WIB via curl, ~18.00–18.03 WIB di browser): homepage PULIH, HTTP 200, beranda tampil normal — status diubah ke Fixed, Issue #1 ditutup kembali dengan komentar retest.
 >
 > IDB-BUG-008 dan IDB-BUG-009 dilaporkan terpisah di `07-Bug-Reports/IDB-BUG-008-google-sso-callback-gagal.md` dan `07-Bug-Reports/IDB-BUG-009-login-akun-tidak-ditemukan.md` (pelapor raouy, 1 Des 2026 ~18:00 WIB, pengujian login setelah situs pulih dari 403).
+>
+> IDB-BUG-010 dilaporkan terpisah di `07-Bug-Reports/IDB-BUG-010-data-bank-tanpa-validasi-field-wajib.md` (pelapor raouy, 2 Des 2026 ~23:47 WIB). Terkait IDB-BB-019, test case baru yang **belum terdaftar di `04-Test-Cases/test-cases.csv`**; BUG-010 belum diretest per 4 Des 2026.
 
 ---
 

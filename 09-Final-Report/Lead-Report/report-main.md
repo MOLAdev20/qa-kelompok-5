@@ -114,9 +114,9 @@ Beban kerja aktual dari riwayat Git:
 | Jadwal pengujian | Ada | **Lemah** | Seluruh tahap masih `TBD` / `NOT STARTED` padahal eksekusi sudah selesai |
 | Pembagian tugas | Ada | **Lemah** | Seluruh peran masih `TBD`; tidak mencerminkan realitas beban kerja |
 | Test case | Ada | Baik | 18 kasus, terstruktur; IDB-BB-019 tidak masuk CSV (F-04) |
-| Test flow | Ada | Baik | FLOW-01 s.d. FLOW-10, tetapi status masih per 28 Nov (F-05) |
+| Test flow | Ada | Baik | FLOW-01 s.d. FLOW-10; status diperbarui 4 Des 2026 (F-05) |
 | Log eksekusi | Ada | Sangat baik | 11 log harian, kronologis, dengan bukti dan kesimpulan per bug |
-| Bug report | Ada | Baik | Template P15 konsisten; ringkasan tabel belum memuat BUG-010 (F-03) |
+| Bug report | Ada | Baik | Template P15 konsisten; ringkasan tabel memuat 10 defect (F-03) |
 | Evidence | Ada | Cukup | 59 berkas (38 PNG, 21 catatan); beberapa retest tidak memiliki PNG (F-07) |
 | Otomasi | Ada | **Belum terbukti** | 8 skrip, 0 hasil eksekusi valid (F-06) |
 | Wawancara | Sebagian | Belum | 22 pertanyaan, tanpa narasumber (F-08) |
@@ -392,18 +392,18 @@ Kelemahan: **baseline regresi tidak pernah diperbarui setelah 28 November.** Smo
 | --- | --- | --- | --- | --- |
 | F-01 | Pengujian pada produksi dijalankan sementara `application-profile.md` menyatakan **status izin belum dikonfirmasi** dan test plan masih Draft | Tata kelola | Risiko etis/hukum; keabsahan akademik | **Tinggi** |
 | F-02 | Empat defect High terbuka 2–9 hari tanpa rencana perbaikan dari pemilik sistem | Manajemen defect | Jalur kritis tidak dapat dinyatakan layak | **Tinggi** |
-| F-03 | Ringkasan pada `Bug_Report_Idbotani.md` hanya memuat 9 baris (BUG-001–009); BUG-010 tidak ada di tabel meski dihitung di README dan laporan akhir | Konsistensi dokumen | Salah hitung risiko oleh pembaca | Sedang |
-| F-04 | BUG-010 merujuk IDB-BB-019 yang tidak terdaftar di `test-cases.csv` | Keterlacakan | Defect tidak dapat diregresi secara terukur | Sedang |
-| F-05 | `metode-pengetesan.md` dan `test-flows.md` masih memuat status 28 Nov (6 bug Open, 0 Fixed) | Konsistensi dokumen | Membingungkan pembaca laporan | Sedang |
+| F-03 | Ringkasan pada `Bug_Report_Idbotani.md` hanya memuat 9 baris (BUG-001–009); BUG-010 tidak ada di tabel meski dihitung di README dan laporan akhir | Konsistensi dokumen | Salah hitung risiko oleh pembaca | Sedang — **ditutup 4 Des 2026** |
+| F-04 | BUG-010 merujuk IDB-BB-019 yang tidak terdaftar di `test-cases.csv` | Keterlacakan | Defect tidak dapat diregresi secara terukur | Sedang — **sebagian ditutup** 4 Des 2026 (status BB-019 didokumentasikan, baris CSV belum ada) |
+| F-05 | `metode-pengetesan.md` dan `test-flows.md` masih memuat status 28 Nov (6 bug Open, 0 Fixed) | Konsistensi dokumen | Membingungkan pembaca laporan | Sedang — **ditutup 4 Des 2026** |
 | F-06 | Otomasi 8 skrip tidak pernah tereksekusi valid; tidak ada hasil di `test-results/` | Verifikasi | Klaim efisiensi/cross-browser tidak terbukti | **Tinggi** |
 | F-07 | Retest halaman ber-login (keranjang, `/k/ojek`) tidak memiliki bukti PNG sejak 2 Des; BUG-008/009 tanpa PNG | Keterauditan | Sulit diverifikasi pihak ketiga | Sedang |
 | F-08 | Wawancara QA belum dilaksanakan; 22 pertanyaan tanpa narasumber | Kelengkapan tugas | Laporan akhir belum dapat difinalkan | **Tinggi** |
 | F-09 | Tidak ada penetapan formal kriteria keluar dan dokumen penutupan pengujian | Proses 29119 | Sign-off tidak berbasis kriteria | Sedang |
 | F-10 | Insiden Critical 79,7 jam tidak memiliki bukti eskalasi formal ke pemilik sistem/dosen | Manajemen insiden | Risiko reputasi dan keterlambatan proyek | Sedang |
-| F-11 | `testing-schedule.md` dan `task-distribution.md` masih template `TBD` padahal pekerjaan sudah berjalan | Perencanaan | Tidak ada baseline jadwal/peran untuk diaudit | Rendah |
+| F-11 | `testing-schedule.md` dan `task-distribution.md` masih template `TBD` padahal pekerjaan sudah berjalan | Perencanaan | Tidak ada baseline jadwal/peran untuk diaudit | Rendah — **ditutup 4 Des 2026** |
 | F-12 | Beban kerja sangat timpang (62% commit oleh satu anggota) dan seluruh eksekusi manual oleh satu tester | Risiko tim | *Bus factor* = 1 untuk aktivitas inti | **Tinggi** |
 | F-13 | Cakupan data uji sangat sempit: satu produk (Wingko), satu akun uji, satu viewport | Desain uji | Generalisasi hasil terbatas | Sedang |
-| F-14 | Table area pada README (Autentikasi/Pencarian/Keranjang/Ojek/Konfirmasi/Antarmuka) tidak sama dengan pengelompokan laporan akhir (Homepage/Navigation/…) | Konsistensi dokumen | Total tetap 18, tetapi rincian per area berbeda | Rendah |
+| F-14 | Table area pada README (Autentikasi/Pencarian/Keranjang/Ojek/Konfirmasi/Antarmuka) tidak sama dengan pengelompokan laporan akhir (Homepage/Navigation/…) | Konsistensi dokumen | Total tetap 18, tetapi rincian per area berbeda | Rendah — **ditutup 4 Des 2026** |
 
 ---
 
@@ -445,8 +445,8 @@ Kelemahan: **baseline regresi tidak pernah diperbarui setelah 28 November.** Smo
 | --- | --- | --- | --- | --- |
 | Q-01 | Dapatkan konfirmasi izin tertulis; perbarui `application-profile.md` dan naikkan test plan dari Draft | Koordinator (Sabilul/Fachriz) | 5 Des 2026 | Status izin = Confirmed; test plan = Approved |
 | Q-02 | Tambahkan IDB-BB-019 ke `test-cases.csv` dan IDB-BB-020 (akses homepage) | Pemilik laporan bug (Fabian) | 5 Des 2026 | CSV berisi 20 baris; seluruh defect memiliki TC ID |
-| Q-03 | Rekonsiliasi dokumen: tabel ringkasan BUG-010, `metode-pengetesan.md`, `test-flows.md`, tabel area README | Ramanitia | 5 Des 2026 | Tidak ada perbedaan angka antar dokumen |
-| Q-04 | Isi `testing-schedule.md` dan `task-distribution.md` dengan tanggal dan peran aktual | Ketua kelompok | 5 Des 2026 | Semua baris `TBD` hilang |
+| Q-03 | Rekonsiliasi dokumen: tabel ringkasan BUG-010, `metode-pengetesan.md`, `test-flows.md`, tabel area README | Ramanitia | **selesai 4 Des 2026** (kecuali tabel area README) | Tidak ada perbedaan angka antar dokumen |
+| Q-04 | Isi `testing-schedule.md` dan `task-distribution.md` dengan tanggal dan peran aktual | Ketua kelompok | **selesai 4 Des 2026** | Semua baris `TBD` hilang |
 | Q-05 | Eksekusi Playwright AT-01 s.d. AT-07 dari jaringan yang diizinkan; unggah hasil | Fachriz | 6 Des 2026 | Laporan berisi versi Playwright, browser, waktu, PASS/FAIL per AT-ID |
 | Q-06 | Retest BUG-010 dan lengkapi PNG bukti untuk sesi 2–4 Des | Ramanitia/Fabian | 6 Des 2026 | BUG-010 punya hasil retest; bukti keranjang/Ojek tersedia |
 | Q-07 | Laksanakan wawancara QA (minimal 3 tahun pengalaman) dan unggah transkrip ringkas | Seluruh tim | 6–7 Des 2026 | Profil narasumber terverifikasi + ringkasan disetujui |
@@ -490,7 +490,7 @@ Pengujian dapat dinyatakan selesai apabila **seluruh** kondisi berikut terpenuhi
 | --- | --- | --- |
 | Pendahuluan & profil objek | Siap | Tambahkan pernyataan izin setelah Q-01 |
 | Standar & literatur | Siap | Tambahkan status verifikasi SINTA jurnal 2–4 secara eksplisit |
-| Metodologi | Siap | Perbarui status per 4 Des (bukan 28 Nov) |
+| Metodologi | Siap | Status sudah diperbarui ke 4 Des 2026 |
 | Hasil manual | Siap | Tambahkan *effective pass rate* 75% dan penjelasan |
 | Hasil automation | **Kosong** | Isi setelah Q-05 atau nyatakan sebagai keterbatasan |
 | Defect & severity | Siap | Tambahkan BUG-010 pada tabel ringkasan |
