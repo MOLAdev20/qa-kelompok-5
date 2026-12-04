@@ -1,12 +1,14 @@
 # Laporan Akhir QA — Website Idbotani
 
-**DRAF — 28 Nov 2026.** Status draf karena wawancara belum dilakukan dan
+**DRAF — diperbarui 4 Des 2026.** Status draf karena wawancara belum dilakukan dan
 automation belum dieksekusi (lihat §7). Semua angka di bawah ini berasal dari
-data aktual repo, bukan asumsi. Retest harian 28 Nov 2026 sudah masuk
-(log 28 Nov, Rama): 6 bug tetap Open, 0 Fixed; email reset password yang
-diminta 27 Nov 08.47 WIB tidak ditemukan di Gmail setelah ~24 jam —
-keterlambatan tersingkir, mendukung BUG-001. Google Login masih pending
-(tab pemilih akun sudah tertutup).
+data aktual repo, bukan asumsi. Retest harian sudah berjalan sampai 4 Des 2026
+(log 29 Nov–4 Des, Rama): 9 bug masih Open, 1 Fixed (IDB-BUG-007, homepage 403,
+situs pulih 1 Des 2026). Email reset password yang diminta 27 Nov 08.47 WIB
+tidak ditemukan di Gmail setelah ~24 jam — keterlambatan tersingkir, mendukung
+BUG-001. Login via Google kini tercatat sebagai IDB-BUG-008 (gagal di callback
+SSO, 1 Des 2026). IDB-BUG-006 terkonfirmasi sebagai defect nyata pada 4 Des
+2026 (lihat §5).
 
 **Kelompok:** Kelompok 5, Kelas V.714, Teknik Informatika, Universitas Pamulang
 **Mata kuliah:** Testing & QA Perangkat Lunak — Dosen: Asep Erlan Maulana, S.Kom., M.Kom.
@@ -39,7 +41,7 @@ memberikan laporan terstruktur beserta rekomendasi.
 ## 3. Metodologi
 
 - **Black-box:** 18 test case IDB-BB-001 s.d. 018, dieksekusi manual
-  25–27 Nov 2026, retest harian untuk 6 bug terbuka.
+  25–27 Nov 2026, retest harian 25 Nov–4 Des 2026 untuk bug terbuka.
 - **Grey-box / White-box:** tidak ada akses source code maupun dokumentasi
   internal resmi — folder `05-Manual-Testing/grey-box-testing/` dan
   `white-box-testing/` hanya berisi README. Tidak ada klaim hasil di sini.
@@ -86,9 +88,9 @@ Catatan penting atas angka PASS:
 
 ## 5. Defect — Ringkasan
 
-Sumber: `07-Bug-Reports/Bug_Report_Idbotani.md`. Semua masih **Open** per
-retest 27 Nov 2026 (0 Fixed). Siklus hidup bug mengikuti P15:
-New → Open → Fixed → Retest → Closed/Reopen; keenam bug masih di tahap Open.
+Sumber: `07-Bug-Reports/Bug_Report_Idbotani.md`. Per 4 Des 2026: **9 Open,
+1 Fixed** (IDB-BUG-007, homepage 403 — situs pulih 1 Des 2026). Siklus hidup bug
+mengikuti P15: New → Open → Fixed → Retest → Closed/Reopen.
 
 | Bug ID | Judul | Severity | Priority | Test Case |
 |---|---|---|---|---|
@@ -98,13 +100,24 @@ New → Open → Fixed → Retest → Closed/Reopen; keenam bug masih di tahap O
 | IDB-BUG-004 | Mini-keranjang dan ringkasan tidak refresh setelah item dihapus | Low | P3 | IDB-BB-007 |
 | IDB-BUG-005 | Format harga di detail produk tanpa awalan "Rp" | Low | P4 | IDB-BB-005 |
 | IDB-BUG-006 | Daftar Produk OJEK tidak tampil untuk tamu | Low | P3 | IDB-BB-015 |
+| IDB-BUG-007 | Homepage mengembalikan 403 Forbidden, situs tidak bisa diakses | Critical | P1 | Smoke test |
+| IDB-BUG-008 | Daftar/masuk via SSO Google gagal di callback | High | P2 | IDB-BB-006 |
+| IDB-BUG-009 | Login dengan akun belum terdaftar: notifikasi akun tidak ditemukan | Medium | P3 | IDB-BB-006 |
+| IDB-BUG-010 | Data Bank bisa disimpan tanpa nomor rekening dan atas nama | High | P2 | IDB-BB-019 |
 
-**Temuan pra-verifikasi 28 Nov (bukan perubahan status):** pemeriksaan
-HTML/JS `/k/ojek` menemukan `#kurirProdukWrap` ada di DOM dan hanya
-ditampilkan bila jenis layanan Delivery/Belanja dipilih
-(`toggleKurirProdukWrap()`). Precondition IDB-BB-015 kemungkinan kurang
-lengkap — perlu verifikasi di browser sebelum status BUG-006 diubah. Detail
-di `06-Automation-Testing/retest-checklist-2026-11-28.md`.
+**IDB-BUG-006 — terkonfirmasi sebagai defect (4 Des 2026):** pemeriksaan
+HTML live `/k/ojek` pada 3 Des 11.08 WIB dan 4 Des 11.06 WIB membuktikan
+opsi Delivery/Belanja TIDAK ADA di formulir — dropdown `#kurirJenis` hanya
+berisi `Pilih jenis kurir`, Instant, Regular, dan tombol layanan hanya
+Instant/Regular; opsi ditulis statis di HTML, bukan via AJAX. Karena itu
+`isDeliveryBelanjaType()` tidak pernah bisa true dan `#kurirProdukWrap`
+(Daftar Produk) tidak pernah bisa tampil, untuk tamu maupun saat login
+(Rama, 27–28 Nov dan 2–4 Des, juga hanya melihat Instant/Regular).
+Jadi ini bukan precondition test case yang kurang, melainkan defect nyata:
+jenis layanan pemicu Daftar Produk hilang dari formulir. IDB-BB-015 tetap
+FAIL, IDB-BUG-006 tetap Open. Detail di
+`05-Manual-Testing/testing-evidence/IDB-BB-015/execution-notes.md` dan
+`07-Bug-Reports/Bug_Report_Idbotani.md`.
 Pemeriksaan HTML yang sama mengonfirmasi BUG-005 masih reproduksi
 (harga detail masih `3.500`).
 
@@ -132,47 +145,58 @@ dan PASS/FAIL per ID — jangan isi dokumen ini sebelum itu.
 - **Cross-browser:** baru Chrome. Firefox/Edge direncanakan lewat
   Playwright (AT-01 s.d. AT-07), belum dieksekusi.
 - **Konfirmasi pesanan:** tidak ada test case selain 008/009 yang BLOCKED.
-- **Retest 28 Nov:** sudah dilakukan Rama 08.43–08.48 WIB (log 28 Nov);
-  hasilnya sudah masuk §5. Retest berikutnya 29 Nov: ulangi 6 bug terbuka.
+- **Retest harian:** sudah dilakukan Rama 29 Nov–4 Des 2026 (log harian di
+  `05-Manual-Testing/`); hasilnya sudah masuk §5. Retest berikutnya:
+  ulangi 9 bug terbuka.
 
 ## 8. Analisis Kualitas
 
 - Fungsionalitas inti yang bisa diuji sebagai tamu sebagian besar berjalan:
   beranda, kategori, pencarian (cocok dan tidak cocok), detail produk,
   halaman Ojek, validasi form kosong, dan responsivitas mobile.
-- Dua temuan High/P1 terkonsentrasi di autentikasi OTP (BUG-001/002):
-  pengguna biasa tidak bisa menyelesaikan verifikasi lewat jalur normal
-  (kode tidak sampai), sementara jalur di halaman itu sendiri meniadakan
-  fungsi verifikasi dua faktor (kode tampil di halaman). Ini temuan
-  terpenting laporan ini dan perlu ditindaklanjuti pemilik sistem.
-- Empat temuan Low lainnya konsisten dan sudah diretest tiga hari
-  berturut-turut (25–27 Nov) tanpa perubahan — menunjukkan defect yang
-  stabil, bukan gangguan sesaat.
-- Satu-satunya FAIL (IDB-BB-015) kini dipertanyakan precondition-nya
-  (lihat §5) — contoh bahwa test case yang baik (P16) sama pentingnya
-  dengan eksekusi yang baik.
+- Empat temuan High masih Open: dua P1 di autentikasi OTP (BUG-001/002) —
+  pengguna tidak bisa menyelesaikan verifikasi lewat jalur normal (kode tidak
+  sampai), sementara kode tampil di halaman sehingga meniadakan fungsi
+  verifikasi dua faktor; satu P2 di SSO Google (BUG-008, gagal di callback);
+  satu P2 di validasi Data Bank (BUG-010, rekening tersimpan tanpa nomor
+  rekening dan atas nama). Temuan OTP tetap yang terpenting dan perlu
+  ditindaklanjuti pemilik sistem, diikuti validasi Data Bank karena menyangkut
+  data keuangan.
+- Temuan Low lainnya konsisten dan sudah diretest harian sampai 4 Des 2026
+  tanpa perubahan — menunjukkan defect yang stabil, bukan gangguan sesaat.
+- Satu-satunya FAIL (IDB-BB-015) kini terkonfirmasi sebagai defect nyata
+  (lihat §5): jenis layanan pemicu Daftar Produk hilang dari formulir —
+  contoh bahwa akar penyebab harus dibuktikan dari kode dan perilaku situs,
+  bukan hanya dari dugaan precondition.
 
 ## 9. Kesimpulan
 
 Situs Idbotani layak digunakan untuk alur tamu yang diuji, dengan catatan
 dua defect High di autentikasi OTP harus diperbaiki sebelum alur login
-diandalkan. Enam bug masih Open per 28 Nov 2026; tidak ada yang dinyatakan
-Fixed tanpa bukti retest.
+diandalkan. Sembilan bug masih Open per 4 Des 2026; satu bug (IDB-BUG-007)
+dinyatakan Fixed 1 Des 2026 setelah situs pulih, dengan bukti retest.
 
 ## 10. Rekomendasi
 
 1. **P1 — Perbaiki pengiriman OTP (BUG-001)** dan **hentikan penayangan kode
    OTP di halaman verifikasi (BUG-002)**; verifikasi ulang end-to-end
    setelah perbaikan, termasuk email reset password.
-2. **P3 — Beri pemberitahuan minimal order (BUG-003)** dan **refresh
+2. **P2 — Perbaiki callback SSO Google (BUG-008)** dan **tambahkan validasi
+   field wajib di Data Bank (BUG-010):** nomor rekening dan atas nama tidak
+   boleh tersimpan kosong; tampilkan pesan validasi inline dan umpan balik
+   sukses/gagal setelah simpan.
+3. **P3 — Beri pemberitahuan minimal order (BUG-003)** dan **refresh
    mini-cart/ringkasan setelah hapus item (BUG-004)** tanpa perlu reload.
-3. **P3 — Perjelas Daftar Produk OJEK (BUG-006):** bila fitur memang hanya
-   untuk Delivery/Belanja, tampilkan petunjuknya di halaman; bila untuk
-   semua layanan, tampilkan selalu. Perbaiki precondition IDB-BB-015.
-4. **P4 — Samakan format harga (BUG-005):** tampilkan `Rp 3.500` di detail
+4. **P3 — Kembalikan opsi Delivery/Belanja di formulir OJEK (BUG-006):**
+   opsi pemicu Daftar Produk hilang dari formulir, jadi Daftar Produk tidak
+   pernah bisa tampil. Bila layanan Delivery/Belanja masih ada, kembalikan
+   opsinya; bila layanan itu sudah dihentikan, hapus teks bantuan
+   "Khusus layanan Delivery/Belanja" dan logika kondisionalnya agar tidak
+   menyesatkan. Perbarui precondition IDB-BB-015 setelah opsi kembali ada.
+5. **P4 — Samakan format harga (BUG-005):** tampilkan `Rp 3.500` di detail
    seperti di daftar produk.
-5. **Verifikasi ongkir Rp 0 (IDB-BB-014)** dengan tarif resmi sebelum
+6. **Verifikasi ongkir Rp 0 (IDB-BB-014)** dengan tarif resmi sebelum
    disimpulkan benar/salah.
-6. Selesaikan wawancara dan eksekusi ulang automation, lalu perbarui
+7. Selesaikan wawancara dan eksekusi ulang automation, lalu perbarui
    laporan ini dari DRAF menjadi Final — tanpa mengubah angka yang sudah
    terverifikasi di §4–§5.
