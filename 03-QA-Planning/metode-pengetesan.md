@@ -43,7 +43,7 @@ Daftar ini adalah adaptasi rencana kerja proyek mahasiswa, bukan reproduksi leng
 | Performance efficiency | Pengukuran non-destruktif pada staging | Hanya pada lingkungan yang disetujui; **bukan** uji beban di production tanpa izin |
 | Compatibility | Uji lintas browser / perangkat | Chrome, Firefox, Edge; Desktop & Mobile — IDB-BB-010 |
 | Interaction capability | Skenario usability dan observasi antarmuka | IDB-BB-010, IDB-BB-018 (pengalih bahasa ID/EN/ZH) |
-| Reliability | Pengulangan skenario dan pencatatan kegagalan | Retest 26–28 Nov 2026 |
+| Reliability | Pengulangan skenario dan pencatatan kegagalan | Retest harian 25 Nov – 4 Des 2026 (11 log eksekusi) |
 | Security | Review terbatas dan pengujian berizin | Akun, sesi, dan informasi — **tanpa** pengujian keamanan invasif |
 | Maintainability | White-box / code review | Hanya bila source code diberikan — saat ini **BLOCKED** |
 | Flexibility | Uji konfigurasi / lingkungan yang tersedia | Sesuai lingkungan yang tersedia |
@@ -51,22 +51,23 @@ Daftar ini adalah adaptasi rencana kerja proyek mahasiswa, bukan reproduksi leng
 
 ## 5. Pemetaan metode ke modul dan test case
 
-Status per 28 Nov 2026 dari `04-Test-Cases/test-cases.csv`.
+Status per **4 Desember 2026** dari `04-Test-Cases/test-cases.csv` (18 test case: 15 PASS, 1 FAIL, 2 BLOCKED).
 
 | Modul | Metode | Test case | Status |
 | --- | --- | --- | --- |
-| Beranda & navigasi | Black-box | IDB-BB-001, IDB-BB-002 | PASS |
+| Beranda & navigasi | Black-box | IDB-BB-001, IDB-BB-002 | PASS (sempat tertahan 28 Nov–1 Des karena IDB-BUG-007; pulih dan berstatus Fixed) |
 | Pencarian | Black-box; boundary / negative test | IDB-BB-003, IDB-BB-004 | PASS |
-| Detail produk | Black-box | IDB-BB-005 | PASS (temuan IDB-BUG-005: harga tanpa awalan "Rp") |
-| Autentikasi & akun | Black-box | IDB-BB-006 | PASS (temuan IDB-BUG-001, IDB-BUG-002 soal OTP) |
-| Keranjang belanja | Black-box; integration test | IDB-BB-007 | PASS (temuan IDB-BUG-003, IDB-BUG-004) |
+| Detail produk | Black-box | IDB-BB-005 | PASS (temuan IDB-BUG-005: harga tanpa awalan "Rp" — masih reproduksi per 4 Des) |
+| Autentikasi & akun | Black-box | IDB-BB-006 | PASS (temuan IDB-BUG-001, IDB-BUG-002 soal OTP; IDB-BUG-008 SSO Google; IDB-BUG-009 pesan akun belum terdaftar) |
+| Keranjang belanja | Black-box; integration test | IDB-BB-007 | PASS (temuan IDB-BUG-003, IDB-BUG-004 — masih reproduksi per 4 Des) |
 | Pesanan | Black-box di sandbox | IDB-BB-008 | **BLOCKED** — butuh sandbox dan akun uji |
 | Pelacakan pesanan | Black-box | IDB-BB-009 | **BLOCKED** — butuh pesanan uji |
 | Responsivitas | Black-box (viewport mobile 390x844) | IDB-BB-010 | PASS |
-| Layanan OJEK | Black-box | IDB-BB-011 s.d. IDB-BB-017 | PASS, kecuali IDB-BB-015 **FAIL** (temuan IDB-BUG-006: Daftar Produk tidak tampil) |
-| UI/UX & bahasa | Black-box | IDB-BB-018 | PASS |
+| Layanan OJEK | Black-box | IDB-BB-011 s.d. IDB-BB-017 | PASS, kecuali IDB-BB-015 **FAIL** (IDB-BUG-006: Daftar Produk tidak dapat tampil karena opsi pemicu Delivery/Belanja tidak ada di formulir — terkonfirmasi lewat inspeksi HTML live 4 Des 2026) |
+| UI/UX & bahasa | Black-box | IDB-BB-018 | PASS (pengalih bahasa via Google Translate, bukan terjemahan native) |
+| Data Bank / profil rekening | Black-box | IDB-BB-019 — **belum terdaftar di `test-cases.csv`**, ditambahkan 2 Des 2026 | Temuan IDB-BUG-010 (High/P2): field wajib kosong tetap tersimpan; belum diretest per 4 Des |
 
-> **Catatan 28 Nov 2026:** homepage mengembalikan `403 Forbidden` (IDB-BUG-007, Critical/P1). Smoke test beranda (IDB-BB-001) tidak dapat dijalankan ulang sampai layanan pulih; retest dilakukan setelah perbaikan di sisi hosting/server.
+> **Catatan insiden 28 Nov – 1 Des 2026:** homepage mengembalikan `403 Forbidden` (IDB-BUG-007, Critical/P1) selama ±79,7 jam. Retest IDB-BUG-001 s.d. 006 terblokir pada 29–30 Nov dan 1 Des pagi; situs pulih 1 Des 2026 17:57 WIB dan BUG-007 dinyatakan Fixed setelah retest. Seluruh status di atas adalah status per 4 Des 2026.
 
 ## 6. Kriteria dan status hasil
 

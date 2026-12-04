@@ -162,15 +162,20 @@ Detail per area ada di `09-Final-Report/laporan-akhir-qa-idbotani.md`.
 Automation Playwright (AT-01 s.d. AT-08) sudah dibuat 28 Nov 2026 tetapi belum dieksekusi,
 jadi belum masuk hitungan di bawah ini.
 
-| Modul yang Diuji               | Total _Test Case_ | _Passed_ | _Failed_ | _Blocked_ | Persentase Keberhasilan |
-| ------------------------------ | :---------------: | :------: | :------: | :-------: | :---------------------: |
-| Autentikasi (Login/Register)   |        `1`        |   `1`    |   `0`    |    `0`    |         `100%`          |
-| Pencarian & Filter Produk      |        `2`        |   `2`    |   `0`    |    `0`    |         `100%`          |
-| Keranjang Belanja              |        `1`        |   `1`    |   `0`    |    `0`    |         `100%`          |
-| Layanan Ojek / Pengiriman      |        `7`        |   `6`    |   `1`    |    `0`    |          `86%`          |
-| Konfirmasi & Pelacakan Pesanan |        `2`        |   `0`    |   `0`    |    `2`    |          `0%`           |
-| Antarmuka & Responsivitas      |        `5`        |   `5`    |   `0`    |    `0`    |         `100%`          |
-| **Total Keseluruhan**          |      **`18`**     | **`15`** | **`1`**  |  **`2`**  |        **`83%`**        |
+| Modul yang Diuji                                    | Total _Test Case_ | _Passed_ | _Failed_ | _Blocked_ | Persentase Keberhasilan |
+| --------------------------------------------------- | :---------------: | :------: | :------: | :-------: | :---------------------: |
+| Beranda (IDB-BB-001)                                |        `1`        |   `1`    |   `0`    |    `0`    |         `100%`          |
+| Navigasi / Kategori (IDB-BB-002)                    |        `1`        |   `1`    |   `0`    |    `0`    |         `100%`          |
+| Pencarian Produk (IDB-BB-003–004)                   |        `2`        |   `2`    |   `0`    |    `0`    |         `100%`          |
+| Detail Produk (IDB-BB-005)                          |        `1`        |   `1`    |   `0`    |    `0`    |         `100%`          |
+| Autentikasi & Akun (IDB-BB-006)                     |        `1`        |   `1`    |   `0`    |    `0`    |         `100%`          |
+| Keranjang Belanja (IDB-BB-007)                      |        `1`        |   `1`    |   `0`    |    `0`    |         `100%`          |
+| Pesanan (IDB-BB-008)                                |        `1`        |   `0`    |   `0`    |    `1`    |          `0%`           |
+| Pelacakan Pesanan (IDB-BB-009)                      |        `1`        |   `0`    |   `0`    |    `1`    |          `0%`           |
+| Responsivitas (IDB-BB-010)                          |        `1`        |   `1`    |   `0`    |    `0`    |         `100%`          |
+| Layanan Ojek / Pengiriman (IDB-BB-011–017)          |        `7`        |   `6`    |   `1`    |    `0`    |          `86%`          |
+| Antarmuka, UI/UX & Bahasa (IDB-BB-018)              |        `1`        |   `1`    |   `0`    |    `0`    |         `100%`          |
+| **Total Keseluruhan**                               |      **`18`**     | **`15`** | **`1`**  |  **`2`**  |        **`83%`**        |
 
 Catatan: Per 4 Des 2026, 9 bug masih Open (IDB-BUG-001–006, 008–010; 2 High/P1 soal OTP) dan 1 Fixed (IDB-BUG-007, homepage 403, pulih 1 Des 2026).
 Lihat `07-Bug-Reports/Bug_Report_Idbotani.md`.
