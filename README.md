@@ -42,7 +42,7 @@ Plan pengetesan mengikuti panduan standar yang dipilih kelompok. Detail lengkap 
 
 **Jenis pengujian per karakteristik kualitas (ISO 25010:2023):** fungsional, usability & interaksi, kompatibilitas lintas browser/perangkat, performa non-destruktif (staging saja), reliabilitas (pengulangan & retest), keamanan terbatas (berizin, tanpa pengujian invasif).
 
-> **Yang masih tertahan:** IDB-BB-008 (pesanan) dan IDB-BB-009 (pelacakan) **BLOCKED** — butuh sandbox dan akun uji. Smoke test beranda (IDB-BB-001) tertahan karena homepage mengembalikan `403 Forbidden` sejak 28 Nov 2026 (IDB-BUG-007, Critical/P1) sampai layanan pulih.
+> **Yang masih tertahan:** IDB-BB-008 (pesanan) dan IDB-BB-009 (pelacakan) **BLOCKED** — butuh sandbox dan akun uji. Smoke test beranda (IDB-BB-001) sempat tertahan 28 Nov–1 Des 2026 karena homepage mengembalikan `403 Forbidden` (IDB-BUG-007, Critical/P1); situs pulih 1 Des 2026 dan BUG-007 dinyatakan Fixed.
 
 ## 🧭 Jelajahi Repositori
 
@@ -150,14 +150,14 @@ Berikut adalah struktur direktori yang digunakan untuk mengorganisasi dokumen pe
 ├── 04-Test-Cases/               # test-cases.csv (IDB-BB-001 s.d. 018)
 ├── 05-Manual-Testing/           # Log eksekusi 25–27 Nov, evidence, metrik
 ├── 06-Automation-Testing/       # Skrip Playwright read-only, regression plan
-├── 07-Bug-Reports/              # Bug_Report_Idbotani.md (IDB-BUG-001 s.d. 006)
+├── 07-Bug-Reports/              # Bug_Report_Idbotani.md (IDB-BUG-001 s.d. 010; 9 Open, 1 Fixed)
 ├── 08-Interview/                # Pertanyaan wawancara (belum dilakukan)
 └── 09-Final-Report/             # Draf laporan akhir (laporan-akhir-qa-idbotani.md)
 ```
 
 ## 📊 Ringkasan Hasil Pengujian
 
-Per 27 Nov 2026, dari `04-Test-Cases/test-cases.csv` (18 test case IDB-BB-001 s.d. 018).
+Per 4 Des 2026, dari `04-Test-Cases/test-cases.csv` (18 test case IDB-BB-001 s.d. 018). Retest harian berjalan sampai 4 Des 2026; angka di bawah ini tidak berubah sejak 27 Nov.
 Detail per area ada di `09-Final-Report/laporan-akhir-qa-idbotani.md`.
 Automation Playwright (AT-01 s.d. AT-08) sudah dibuat 28 Nov 2026 tetapi belum dieksekusi,
 jadi belum masuk hitungan di bawah ini.
@@ -172,7 +172,7 @@ jadi belum masuk hitungan di bawah ini.
 | Antarmuka & Responsivitas      |        `5`        |   `5`    |   `0`    |    `0`    |         `100%`          |
 | **Total Keseluruhan**          |      **`18`**     | **`15`** | **`1`**  |  **`2`**  |        **`83%`**        |
 
-Catatan: 6 bug masih Open (IDB-BUG-001 s.d. 006, 2 High/P1 soal OTP).
+Catatan: Per 4 Des 2026, 9 bug masih Open (IDB-BUG-001–006, 008–010; 2 High/P1 soal OTP) dan 1 Fixed (IDB-BUG-007, homepage 403, pulih 1 Des 2026).
 Lihat `07-Bug-Reports/Bug_Report_Idbotani.md`.
 
 ## ⚠️ Pernyataan Akademik (_Disclaimer_)
