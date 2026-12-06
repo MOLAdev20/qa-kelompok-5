@@ -60,3 +60,13 @@ IDB-BUG-003 masih reproduksi: Wingko ditambah dengan Quantity 1, di keranjang me
 IDB-BUG-004 masih reproduksi: setelah item dihapus (tombol ×) tanpa reload, tepat setelah klik baris item, panel ringkasan kanan (Subtotal Rp 35.000, Total 35.000, tombol "Lanjut ke Pembayaran") dan lencana keranjang "1" masih tampil secara visual, dan nilai lama masih tersimpan di DOM halaman; beberapa detik kemudian tanpa reload, area utama berubah menjadi "Maaf, Keranjang belanja anda saat ini masih kosong,..." dan lencana menjadi 0, TETAPI mini-keranjang di panel kiri masih menampilkan Wingko "Qty.10 x3,500". Setelah reload, keranjang terkonfirmasi KOSONG dan mini-keranjang ikut bersih; keranjang ditinggalkan kosong. Tidak ada checkout, pesanan, atau pembayaran.
 
 Catatan: halaman keranjang butuh login sehingga tidak bisa di-capture jadi PNG lewat Microlink; tugas browser juga tidak dapat menyimpan tangkapan layar sebagai file — bukti PNG retest keranjang hari ini tidak ada; hasil dicatat di notes ini.
+
+## Retest 6 Des 2026, 08.43–08.44 WIB (saat login)
+
+IDB-BUG-003 masih reproduksi: Wingko ditambah dengan Quantity 1, di keranjang menjadi "Qty. 10 x Rp 3.500", Subtotal Rp 35.000, Total "35.000" — tanpa pemberitahuan kenaikan jumlah. Modal hanya "Berhasil Ditambahkan" / "Produk telah ditambahkan ke keranjang".
+
+IDB-BUG-004 masih reproduksi: setelah item dihapus (tombol ×) tanpa reload, baris item langsung hilang tetapi panel ringkasan kanan (Subtotal Rp 35.000, Total "35.000", tombol "Lanjut ke Pembayaran") MASIH tampil; setelah jeda ~5 detik tanpa reload, panel ringkasan hilang sendiri dan area utama berubah menjadi "Maaf, Keranjang belanja anda saat ini masih kosong,..."; mini-keranjang dropdown yang dibuka setelah itu menampilkan "Wah keranjang belanjaanmu kosong!". TETAPI panel samping tersembunyi (off-canvas) di DOM masih memuat Wingko "Qty. 10 x 3,500" sampai halaman dimuat ulang. Setelah reload, keranjang terkonfirmasi KOSONG dan ditinggalkan kosong. Refresh tertunda, bukan langsung — bukan Fixed. Tidak ada checkout, pesanan, atau pembayaran.
+
+Observasi baru (perlu konfirmasi): lencana keranjang di header menampilkan "0" baik saat keranjang berisi 10 item maupun setelah item dihapus — berbeda dari retest 5 Des (lencana "1" saat berisi). Kemungkinan elemen lencana yang diamati berbeda; belum dijadikan bug baru.
+
+Catatan: halaman keranjang butuh login sehingga tidak bisa di-capture jadi PNG lewat Microlink; tugas browser juga tidak dapat menyimpan tangkapan layar sebagai file — bukti PNG retest keranjang hari ini tidak ada; hasil dicatat di notes ini.
