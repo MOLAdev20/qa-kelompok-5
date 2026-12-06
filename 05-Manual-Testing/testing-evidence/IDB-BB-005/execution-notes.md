@@ -46,3 +46,9 @@ Bukti: step-03-retest-detail-wingko-2026-12-04.png (tangkapan Microlink; tangkap
 Harga utama Wingko masih "3,500" tanpa awalan "Rp" (di bawahnya "Minimal Order 10 Pc"); produk terkait di bawahnya justru sudah memakai "Rp 3.500". "Dilihat 103 kali" di halaman detail saat diuji browser (kartu Wingko di beranda: 99 kali sebelum login 08:46, 102 kali setelah login 08:47, 103 kali setelah logout 08:49). IDB-BUG-005 tetap Open.
 
 Bukti: step-03-retest-detail-wingko-2026-12-05.png (tangkapan Microlink; tangkapan ini menunjukkan "Dilihat 102 kali" — kemungkinan cache Microlink, angka live 103 kali).
+
+## Retest 6 Des 2026, 08.43–08.44 WIB
+
+Harga utama Wingko masih "3,500" tanpa awalan "Rp" (di bawahnya "Minimal Order 10 Pc"); produk terkait di bawahnya justru sudah memakai "Rp 3.500". "Dilihat 108 kali" di halaman detail saat diuji browser. IDB-BUG-005 tetap Open.
+
+Bukti: step-03-retest-detail-wingko-2026-12-06.png (tangkapan Microlink; tangkapan ini menunjukkan "Dilihat 107 kali" — kemungkinan cache Microlink, angka live 108 kali).
