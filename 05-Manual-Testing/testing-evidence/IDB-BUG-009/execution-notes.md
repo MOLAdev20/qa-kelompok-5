@@ -59,3 +59,7 @@ Login dengan qa-tidak-terdaftar-2026@example.com menampilkan lagi notifikasi mer
 ## Retest 6 Des 2026, 08.45–08.46 WIB
 
 Login dengan qa-tidak-terdaftar-2026@example.com tidak berpindah ke halaman Token (URL tetap https://idbotani.com/auth/login); notifikasi merah muda "Gagal! Akun tidak ditemukan didatabase!" (termasuk ejaan "didatabase") lalu halaman beralih ke formulir pendaftaran ("Ayo Gabung dan Daftar Sekarang juga!"); tidak ada proses lanjutan. IDB-BUG-009 tetap Open.
+
+## Retest 7 Des 2026, 08.49–08.51 WIB
+
+Login dengan qa-tidak-terdaftar-2026@example.com diuji dua kali (sebelum dan sesudah login ulang, hasil identik): URL tetap https://idbotani.com/auth/login; notifikasi merah muda "Gagal! Akun tidak ditemukan didatabase!" (termasuk ejaan "didatabase") lalu halaman beralih ke formulir pendaftaran ("Ayo Gabung dan Daftar Sekarang juga!"); tidak ada proses lanjutan. IDB-BUG-009 tetap Open.
