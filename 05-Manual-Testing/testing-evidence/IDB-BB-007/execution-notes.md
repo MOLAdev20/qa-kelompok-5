@@ -70,3 +70,13 @@ IDB-BUG-004 masih reproduksi: setelah item dihapus (tombol ×) tanpa reload, bar
 Observasi baru (perlu konfirmasi): lencana keranjang di header menampilkan "0" baik saat keranjang berisi 10 item maupun setelah item dihapus — berbeda dari retest 5 Des (lencana "1" saat berisi). Kemungkinan elemen lencana yang diamati berbeda; belum dijadikan bug baru.
 
 Catatan: halaman keranjang butuh login sehingga tidak bisa di-capture jadi PNG lewat Microlink; tugas browser juga tidak dapat menyimpan tangkapan layar sebagai file — bukti PNG retest keranjang hari ini tidak ada; hasil dicatat di notes ini.
+
+## Retest 7 Des 2026, 08.47–08.48 WIB (saat login)
+
+IDB-BUG-003 masih reproduksi: Wingko ditambah dengan Quantity 1, di keranjang menjadi "Qty 10", "x Rp 3.500", Subtotal Rp 35.000, Total "35.000", Berat "1 Kg", Status Order "Pending" — tanpa pemberitahuan kenaikan jumlah. Modal hanya "Berhasil Ditambahkan" (Wingko, "Qty.10 x3,500").
+
+IDB-BUG-004 masih reproduksi: setelah item dihapus (tombol ×) tanpa reload, baris item langsung hilang tetapi panel ringkasan kanan (Status Order "Pending", Berat "0 Gram", Subtotal Rp 35.000, Total "35.000", tombol "Lanjut ke Pembayaran") MASIH tampil; setelah jeda ~8 detik tanpa reload, panel ringkasan hilang sendiri dan area utama berubah menjadi "Maaf, Keranjang belanja anda saat ini masih kosong,... Klik Disini Untuk mulai Belanja!"; dropdown mini-keranjang di header yang dibuka setelah hapus menampilkan "Wah keranjang belanjaanmu kosong!". TETAPI panel samping di halaman masih memuat Wingko "Qty.10 x3,500" sampai halaman dimuat ulang. Setelah reload, keranjang terkonfirmasi KOSONG dan ditinggalkan kosong. Refresh tertunda, bukan langsung — bukan Fixed. Tidak ada checkout, pesanan, atau pembayaran.
+
+Observasi lencana TERKONFIRMASI: saat keranjang berisi 10 Wingko, lencana keranjang di header menampilkan "1" (lonceng "0", keranjang "1" — terverifikasi lewat perbesaran area header) — sama seperti 5 Des. Setelah Wingko dihapus, lencana menampilkan "0"; setelah reload keranjang tetap kosong. Observasi 6 Des ("0" saat berisi) tidak terulang; kemungkinan pada 6 Des yang terbaca adalah lencana lonceng, bukan lencana keranjang. Bukan bug baru; observasi ditutup.
+
+Catatan: halaman keranjang butuh login sehingga tidak bisa di-capture jadi PNG lewat Microlink; tugas browser juga tidak dapat menyimpan tangkapan layar sebagai file — bukti PNG retest keranjang hari ini tidak ada; hasil dicatat di notes ini.
