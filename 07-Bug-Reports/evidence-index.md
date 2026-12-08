@@ -45,5 +45,7 @@
 | IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/step-02-tanpa-daftar-produk-2026-12-06.png | Halaman /k/ojek tanpa Daftar Produk (Microlink tampilan tamu; re-check saat login 6 Des 2026) |
 | IDB-BUG-005 | IDB-BB-005 | 05-Manual-Testing/testing-evidence/IDB-BB-005/step-03-retest-detail-wingko-2026-12-07.png | Harga "3,500" tanpa "Rp" (Dilihat 115 kali live; tangkapan Microlink 111 kali), retest 7 Des 2026 |
 | IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/step-02-tanpa-daftar-produk-2026-12-07.png | Halaman /k/ojek tanpa Daftar Produk (Microlink tampilan tamu; re-check saat login 7 Des 2026) |
+| IDB-BUG-005 | IDB-BB-005 | 05-Manual-Testing/testing-evidence/IDB-BB-005/step-03-retest-detail-wingko-2026-12-08.png | Harga "3,500" tanpa "Rp" (Dilihat 122–123 kali live; tangkapan Microlink 121 kali), retest 8 Des 2026 |
+| IDB-BUG-006 | IDB-BB-015 | 05-Manual-Testing/testing-evidence/IDB-BB-015/step-02-tanpa-daftar-produk-2026-12-08.png | Halaman /k/ojek tanpa Daftar Produk (Microlink tampilan tamu; re-check saat login 8 Des 2026) |
 
 Evidence disimpan di `05-Manual-Testing/testing-evidence/` dan dirujuk dari bug report.
