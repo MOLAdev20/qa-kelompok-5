@@ -68,3 +68,7 @@ Tombol Google diklik lagi dari halaman login (diuji dua kali); pemilih akun Goog
 ## Retest 8 Des 2026, 08.46 WIB
 
 Tombol Google diklik lagi dari halaman login; pemilih akun Google terbuka normal ("Sign in with Google", "Choose an account to continue to idbotani.com", menampilkan akun ramanitiak@gmail.com dan okinguppy@gmail.com, keduanya "Signed out", serta "Use another account"). Berhenti di pemilih akun — tidak ada akun yang dipilih, sesuai batasan (butuh klik pengguna). Callback SSO belum teruji ulang hari ini. IDB-BUG-008 tetap Open.
+
+## Retest 9 Des 2026, 08.45 WIB
+
+Tombol Google diklik lagi dari halaman login; pemilih akun Google terbuka normal ("Sign in with Google", "Choose an account to continue to idbotani.com", menampilkan akun ramanitiak@gmail.com dan okinguppy@gmail.com, keduanya "Signed out", serta "Use another account"). Berhenti di pemilih akun — tidak ada akun yang dipilih, sesuai batasan (butuh klik pengguna). Callback SSO belum teruji ulang hari ini. IDB-BUG-008 tetap Open.
