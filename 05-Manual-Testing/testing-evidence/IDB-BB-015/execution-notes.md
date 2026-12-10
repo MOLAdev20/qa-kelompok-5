@@ -119,3 +119,9 @@ Login sebagai ramanitiak, buka https://idbotani.com/k/ojek. Halaman "Pesan Layan
 TETAP TIDAK ADA bagian "Daftar Produk" maupun field nama produk/qty — meski sudah login. IDB-BUG-006 tetap Open; login bukan penyebab. Formulir tidak diisi dan tidak dikirim.
 
 Bukti: step-02-tanpa-daftar-produk-2026-12-09.png (tangkapan Microlink tampilan tamu, 9 Des 2026 — tampilan saat login yang sama diverifikasi langsung di browser tanpa file PNG tersimpan).
+
+Login sebagai ramanitiak, buka https://idbotani.com/k/ojek. Halaman "Pesan Layanan Kurir" hanya berisi formulir kurir (Instant/Regular, Nama lengkap, No. WhatsApp, Alamat Jemput/Tujuan, Hitung Ongkir, Catatan, "Pesan Sekarang") dan "History Pemesanan — Belum ada history pemesanan."; pencarian teks "Daftar Produk" di halaman tidak menemukan apa pun.
+
+TETAP TIDAK ADA bagian "Daftar Produk" maupun field nama produk/qty — meski sudah login. IDB-BUG-006 tetap Open; login bukan penyebab. Formulir tidak diisi dan tidak dikirim.
+
+Bukti: step-02-tanpa-daftar-produk-2026-12-10.png (tangkapan Microlink tampilan tamu, 10 Des 2026 — tampilan saat login yang sama diverifikasi langsung di browser tanpa file PNG tersimpan).
