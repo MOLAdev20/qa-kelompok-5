@@ -71,3 +71,7 @@ Login dengan tidakadaakun12345@gmail.com menampilkan lagi notifikasi merah muda 
 ## Retest 9 Des 2026, 08.45 WIB
 
 Login dengan tidakadaakun12345@gmail.com menampilkan lagi notifikasi merah "Gagal! Akun tidak ditemukan didatabase!" (termasuk ejaan "didatabase") lalu halaman beralih ke formulir pendaftaran ("Ayo Gabung dan Daftar Sekarang juga!"); tidak ada proses lanjutan. Catatan: laporan tugas browser sempat memberi verdict "SUDAH DIPERBAIKI" — DITOLAK, karena bukti yang dilaporkan sendiri (banner merah + typo "didatabase" + beralih ke form Daftar) justru adalah defect-nya, identik dengan retest 2–8 Des. IDB-BUG-009 tetap Open.
+
+## Retest 11 Des 2026, 08.49 WIB
+
+Login dengan tidakadaakun12345@gmail.com menampilkan lagi notifikasi merah muda "Gagal! Akun tidak ditemukan didatabase!" (termasuk ejaan "didatabase") lalu halaman beralih ke formulir pendaftaran ("Ayo Gabung dan Daftar Sekarang juga!"); tidak ada proses lanjutan. IDB-BUG-009 tetap Open.
