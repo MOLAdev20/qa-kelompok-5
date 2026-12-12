@@ -75,3 +75,7 @@ Login dengan tidakadaakun12345@gmail.com menampilkan lagi notifikasi merah "Gaga
 ## Retest 11 Des 2026, 08.49 WIB
 
 Login dengan tidakadaakun12345@gmail.com menampilkan lagi notifikasi merah muda "Gagal! Akun tidak ditemukan didatabase!" (termasuk ejaan "didatabase") lalu halaman beralih ke formulir pendaftaran ("Ayo Gabung dan Daftar Sekarang juga!"); tidak ada proses lanjutan. IDB-BUG-009 tetap Open.
+
+## Retest 12 Des 2026, 08.45 WIB — PESAN BERUBAH
+
+Login dengan tidakadaakun12345@gmail.com kini menampilkan banner merah "Email atau No. Handphone tidak terdaftar, silahkan daftar terlebih dahulu!" (sebelumnya "Gagal! Akun tidak ditemukan didatabase!") lalu halaman beralih ke formulir pendaftaran ("Ayo Gabung dan Daftar Sekarang juga!"). Redaksi membaik, tetapi sistem tetap secara eksplisit membocorkan bahwa akun tidak terdaftar — perilaku inti defect belum hilang. IDB-BUG-009 tetap Open, belum Fixed; perlu keputusan tester/dev apakah pesan baru ini diterima sebagai perbaikan.
