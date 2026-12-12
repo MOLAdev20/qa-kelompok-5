@@ -131,7 +131,6 @@ Pengujian difokuskan pada modul-modul utama yang dapat diakses oleh pengguna umu
 
 ### Lingkungan & Alat Bantu (_Tools_)
 
-_(Sesuaikan daftar di bawah ini dengan alat bantu yang digunakan oleh kelompok Anda)_
 
 - **Peramban (_Browser_):** Google Chrome, Mozilla Firefox, Microsoft Edge.
 - **Dokumentasi _Test Case_ & _Bug Report_:** Microsoft Excel / Google Sheets / Markdown.
