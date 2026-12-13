@@ -116,3 +116,11 @@ IDB-BUG-003 masih reproduksi: tambah Wingko qty 1 → popup "Berhasil Ditambahka
 IDB-BUG-004 masih reproduksi (diulang 2 kali): baris item hilang hampir seketika (<0,2 detik pada pengulangan kedua), panel ringkasan (Total 35.000, "Lanjut ke Pembayaran") masih tampil sesaat dan hilang sendiri sekitar ±1 detik setelah klik ×; panel mini-cart tersembunyi di DOM sesaat masih memuat sisa "Qty.10 x 3,500" meski badge 0. Setelah reload keranjang kosong ("Wah, Keranjang Belanjamu Kosong") dan ditinggalkan kosong. Jeda bervariasi antar hari (~5 detik 6 Des, ~8 detik 7 Des, ~15 detik 8 Des, ≤5 detik 9 Des, ±15 detik 10 Des, ≤5/≤3 detik 11 Des, ±1 detik hari ini) — refresh tertunda, bukan Fixed. Tidak ada checkout, pesanan, atau pembayaran.
 
 Catatan: halaman keranjang butuh login sehingga tidak bisa di-capture jadi PNG lewat Microlink; tugas browser juga tidak dapat menyimpan tangkapan layar sebagai file — bukti PNG retest keranjang hari ini tidak ada; hasil dicatat di notes ini.
+
+## Retest 13 Des 2026, 08.44 WIB
+
+IDB-BUG-003 masih reproduksi: tambah Wingko qty 1 → popup "Berhasil Ditambahkan" tanpa pemberitahuan; mini-cart "Qty.10 x3,500"; keranjang Qty 10, harga satuan Rp 3.500, Subtotal Rp 35.000, Total "35.000", Status Order Pending, Berat 0 Gram; badge header 1.
+
+IDB-BUG-004 masih reproduksi (diulang 2 kali): baris item hilang seketika dan badge langsung 0, panel ringkasan (Subtotal Rp 35.000, Total "35.000", "Lanjut ke Pembayaran") masih tampil sesaat dan hilang sendiri dalam ±1–3 detik; mini-cart tersembunyi di DOM masih memuat Wingko usang "Qty.10 x3,500" sampai reload. Setelah reload keranjang kosong ("Maaf, Keranjang belanja anda saat ini masih kosong,...") dan ditinggalkan kosong.
+
+Catatan: halaman keranjang butuh login sehingga tidak bisa di-capture jadi PNG lewat Microlink; tugas browser juga tidak dapat menyimpan tangkapan layar sebagai file — bukti PNG retest keranjang hari ini tidak ada; hasil dicatat di notes ini.
