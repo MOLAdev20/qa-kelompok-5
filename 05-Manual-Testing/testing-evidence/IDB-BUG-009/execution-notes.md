@@ -91,3 +91,7 @@ Login dengan tidakadaakun12345@gmail.com menampilkan banner "Gagal! Akun tidak d
 ## Retest 15 Des 2026, 08.46 WIB — TEKS LAMA BERTAHAN
 
 Login dengan tidakadaakun12345@gmail.com menampilkan banner "Gagal! Akun tidak ditemukan didatabase!" lalu halaman beralih ke formulir pendaftaran ("Ayo Gabung dan Daftar Sekarang juga!") — sama seperti 13–14 Des. Teks membaik yang teramati 12 Des ("Email atau No. Handphone tidak terdaftar, silahkan daftar terlebih dahulu!") tidak tampil; perbaikan redaksi tidak bertahan dan perilaku inti defect (membocorkan status akun tidak terdaftar) tetap ada. Status tetap Open.
+
+## Retest 16 Des 2026, 08.46 WIB — TEKS LAMA BERTAHAN
+
+Login dengan tidakadaakun12345@gmail.com menampilkan banner "Gagal! Akun tidak ditemukan didatabase!" lalu halaman beralih ke formulir pendaftaran ("Ayo Gabung dan Daftar Sekarang juga!") — sama seperti 13–15 Des. Teks membaik yang teramati 12 Des ("Email atau No. Handphone tidak terdaftar, silahkan daftar terlebih dahulu!") tidak tampil; perbaikan redaksi tidak bertahan dan perilaku inti defect (membocorkan status akun tidak terdaftar) tetap ada. Status tetap Open.
