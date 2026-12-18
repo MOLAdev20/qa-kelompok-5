@@ -156,3 +156,11 @@ IDB-BUG-003 masih reproduksi: tambah Wingko qty 1 → popup "Berhasil Ditambahka
 IDB-BUG-004 masih reproduksi (diulang 2 kali): baris item hilang seketika pada tampilan pertama pasca-klik × di kedua siklus, tetapi panel ringkasan (Subtotal Rp 35.000, Total "35.000", "Lanjut ke Pembayaran") masih tampil lalu hilang sendiri tanpa reload dalam jendela tunggu maks. 15 detik (jeda persis tidak terukur di bawah resolusi itu, tetapi jelas tidak seketika); drawer visual menampilkan "Wah keranjang belanjaanmu kosong!" dan badge 0, tetapi konten drawer/DOM masih memuat Wingko usang "Qty.10 x3,500" sampai reload. Setelah reload keranjang kosong ("Maaf, Keranjang belanja anda saat ini masih kosong,...") dan ditinggalkan kosong.
 
 Catatan: halaman keranjang butuh login sehingga tidak bisa di-capture jadi PNG lewat Microlink; tugas browser juga tidak dapat menyimpan tangkapan layar sebagai file — bukti PNG retest keranjang hari ini tidak ada; hasil dicatat di notes ini.
+
+## Retest 18 Des 2026, 08.44–08.47 WIB (saat login)
+
+IDB-BUG-003 masih reproduksi: tambah Wingko qty 1 → popup "Berhasil Ditambahkan" tanpa pemberitahuan; mini-cart "Qty.10 x3,500"; keranjang Qty 10, harga satuan Rp 3.500, Subtotal Rp 35.000, Total "35.000", Status Order Pending, Berat 1000 Gram; badge header 1.
+
+IDB-BUG-004 masih reproduksi (diulang 2 kali): baris item hilang seketika pada tampilan pertama pasca-klik × di kedua siklus, tetapi panel ringkasan usang (Subtotal Rp 35.000, Total "35.000", "Lanjut ke Pembayaran", Status Order Pending, Berat 0 Gram / "Berat Gram" tanpa angka) masih tampil lalu hilang sendiri tanpa reload dalam jendela pengamatan 20 detik (detik presisi tidak diukur); mini-cart dropdown menampilkan "Wah keranjang belanjaanmu kosong!" dan badge 0, tetapi konten drawer/DOM masih memuat Wingko usang "Qty.10 x3,500" sampai reload. Setelah reload drawer kosong dan keranjang ditinggalkan kosong. Catatan tambahan: pada kunjungan akhir ke keranjang kosong, panel kanan masih menampilkan sisa "Lanjut ke Pembayaran", "Status Order Pending", dan "Berat Gram" tanpa angka.
+
+Catatan: halaman keranjang butuh login sehingga tidak bisa di-capture jadi PNG lewat Microlink; tugas browser juga tidak dapat menyimpan tangkapan layar sebagai file — bukti PNG retest keranjang hari ini tidak ada; hasil dicatat di notes ini.
