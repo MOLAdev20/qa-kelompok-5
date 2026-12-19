@@ -103,3 +103,7 @@ Login dengan tidakadaakun12345@gmail.com menampilkan banner "Gagal! Akun tidak d
 ## Retest 18 Des 2026, 08.50 WIB — TEKS LAMA BERTAHAN
 
 Login dengan qa-tidak-ada-xyz@example.com menampilkan banner "Gagal! Akun tidak ditemukan didatabase!" di halaman Token — sama seperti 13–17 Des. Teks membaik yang teramati 12 Des ("Email atau No. Handphone tidak terdaftar, silahkan daftar terlebih dahulu!") tidak tampil; perbaikan redaksi tidak bertahan dan perilaku inti defect (membocorkan status akun tidak terdaftar) tetap ada. Status tetap Open.
+
+## Retest 19 Des 2026, 08.47 WIB — TEKS LAMA BERTAHAN
+
+Login dengan qa-tidak-ada-xyz@example.com menampilkan banner "Gagal! Akun tidak ditemukan didatabase!" lalu halaman beralih ke formulir pendaftaran ("Ayo Gabung dan Daftar Sekarang juga!") — sama seperti 13–18 Des. Teks membaik yang teramati 12 Des ("Email atau No. Handphone tidak terdaftar, silahkan daftar terlebih dahulu!") tidak tampil; perbaikan redaksi tidak bertahan dan perilaku inti defect (membocorkan status akun tidak terdaftar) tetap ada. Status tetap Open.
