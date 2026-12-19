@@ -175,3 +175,9 @@ Bukti: step-02-tanpa-daftar-produk-2026-12-17.png (tangkapan Microlink tampilan 
 TETAP TIDAK ADA bagian "Daftar Produk" di /k/ojek meski sudah login — halaman menampilkan "Pesan Layanan Kurir" (Instant/Regular, nama terisi ramanitiak, No. WhatsApp terisi otomatis) dan "History Pemesanan" ("Belum ada history pemesanan."). Pencarian teks "Daftar Produk" 0 hasil. IDB-BUG-006 tetap Open; login bukan penyebab. Formulir tidak diisi dan tidak dikirim.
 
 Bukti: step-02-tanpa-daftar-produk-2026-12-18.png (tangkapan Microlink tampilan tamu, 18 Des 2026 — tampilan saat login diverifikasi langsung di browser tanpa file PNG tersimpan).
+
+## Retest 19 Des 2026, 08.47 WIB (saat login)
+
+TETAP TIDAK ADA bagian "Daftar Produk" di /k/ojek meski sudah login — halaman menampilkan "Pesan Layanan Kurir" (Instant/Regular, nama terisi ramanitiak, No. WhatsApp terisi otomatis) dan "History Pemesanan" ("Belum ada history pemesanan."). Pencarian teks "Daftar Produk" 0 hasil. IDB-BUG-006 tetap Open; login bukan penyebab. Formulir tidak diisi dan tidak dikirim.
+
+Bukti: step-02-tanpa-daftar-produk-2026-12-19.png (tangkapan Microlink tampilan tamu, 19 Des 2026 — tampilan saat login diverifikasi langsung di browser tanpa file PNG tersimpan).
