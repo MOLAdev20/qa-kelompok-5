@@ -187,3 +187,9 @@ Bukti: step-02-tanpa-daftar-produk-2026-12-19.png (tangkapan Microlink tampilan 
 TETAP TIDAK ADA bagian "Daftar Produk" di /k/ojek meski sudah login — halaman menampilkan "Pesan Layanan Kurir" (Instant/Regular, nama terisi ramanitiak, No. WhatsApp terisi otomatis), "Alamat Jemput", "Alamat Tujuan", dan "History Pemesanan" ("Belum ada history pemesanan."). Pencarian teks "Daftar Produk" 0 hasil. IDB-BUG-006 tetap Open; login bukan penyebab. Formulir tidak diisi dan tidak dikirim.
 
 Bukti: tidak ada PNG hari ini — Microlink mengembalikan HTTP 429 (rate limit) dan layanan screenshot alternatif terhalang halaman pemeriksaan Cloudflare IdBotani ("Checking your browser before accessing idbotani.com"); tampilan saat login diverifikasi langsung di browser tanpa file PNG tersimpan. Bila perlu PNG, ambil dari Chrome tester.
+
+## Retest 21 Des 2026, 08.48 WIB (saat login)
+
+TETAP TIDAK ADA bagian "Daftar Produk" di /k/ojek meski sudah login — halaman menampilkan "Pesan Layanan Kurir" (Instant/Regular, nama terisi ramanitiak, No. WhatsApp terisi otomatis), "Alamat Jemput", "Alamat Tujuan", dan "History Pemesanan" ("Belum ada history pemesanan."). Pencarian teks "Daftar Produk" 0 hasil. IDB-BUG-006 tetap Open; login bukan penyebab. Formulir tidak diisi dan tidak dikirim.
+
+Bukti: step-02-tanpa-daftar-produk-2026-12-21.png (tangkapan Microlink tampilan tamu, 21 Des 2026 — tampilan saat login diverifikasi langsung di browser tanpa file PNG tersimpan).
