@@ -111,3 +111,7 @@ Login dengan qa-tidak-ada-xyz@example.com menampilkan banner "Gagal! Akun tidak 
 ## Retest 20 Des 2026, 08.46 WIB — TEKS LAMA BERTAHAN
 
 Login dengan qa-tidak-ada-xyz@example.com menampilkan banner "Gagal! Akun tidak ditemukan didatabase!" lalu halaman beralih ke formulir pendaftaran ("Ayo Gabung dan Daftar Sekarang juga!") — sama seperti 13–19 Des. Teks membaik yang teramati 12 Des ("Email atau No. Handphone tidak terdaftar, silahkan daftar terlebih dahulu!") tidak tampil; perbaikan redaksi tidak bertahan dan perilaku inti defect (membocorkan status akun tidak terdaftar) tetap ada. Status tetap Open.
+
+## Retest 21 Des 2026, 08.43 WIB — TEKS LAMA BERTAHAN
+
+Login dengan qa-tidak-terdaftar-20261221@example.com menampilkan banner "Gagal! Akun tidak ditemukan didatabase!" — sama seperti 13–20 Des. Teks membaik yang teramati 12 Des ("Email atau No. Handphone tidak terdaftar, silahkan daftar terlebih dahulu!") tidak tampil; perbaikan redaksi tidak bertahan dan perilaku inti defect (membocorkan status akun tidak terdaftar) tetap ada. Status tetap Open.
