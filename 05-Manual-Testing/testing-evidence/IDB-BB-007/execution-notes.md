@@ -196,3 +196,11 @@ IDB-BUG-003 masih reproduksi: tambah Wingko qty 1 → popup "Berhasil Ditambahka
 IDB-BUG-004 masih reproduksi (diulang 2 kali): siklus 1 sesaat setelah klik × area utama sudah "Wah keranjang belanjaanmu kosong!" dan badge 0, tetapi panel ringkasan masih tampil; pada pemeriksaan +3 detik ringkasan sudah hilang dan tidak muncul lagi sampai pengamatan ±10 detik tanpa reload. Siklus 2: ringkasan masih tampil sesaat setelah klik, sudah hilang pada pemeriksaan +1 detik berikutnya (granularitas pengukuran ±1–3 detik), tidak muncul lagi sampai ±10 detik tanpa reload. Drawer visual kosong, tetapi konten drawer/DOM masih memuat Wingko usang "Qty. 10 x 3,500", "Subtotal Rp. 35.000" sampai reload. Setelah reload keranjang kosong dan ditinggalkan kosong tanpa sisa panel ringkasan.
 
 Catatan: halaman keranjang butuh login sehingga tidak bisa di-capture jadi PNG lewat Microlink; tugas browser juga tidak dapat menyimpan tangkapan layar sebagai file — bukti PNG retest keranjang hari ini tidak ada; hasil dicatat di notes ini.
+
+## Retest 23 Des 2026, 08.46–08.47 WIB (saat login)
+
+IDB-BUG-003 masih reproduksi: tambah Wingko qty 1 → popup "Berhasil Ditambahkan" / "Wingko" tanpa pemberitahuan; mini-cart "Qty. 10 x 3,500"; keranjang Qty 10, harga satuan "x Rp 3.500", Subtotal Rp 35.000, Total "35.000", Status Pending, Berat 0 Gram; badge header 1.
+
+IDB-BUG-004 masih reproduksi (diulang 2 kali, kedua siklus identik): sesaat setelah klik × area utama sudah "Wah keranjang belanjaanmu kosong!" dan badge 0, tetapi panel ringkasan masih tampil; pada pemeriksaan +1 detik ringkasan sudah hilang, tetap hilang pada +3 dan +10 detik tanpa reload dan tidak muncul lagi. Drawer visual kosong, tetapi konten drawer/DOM masih memuat Wingko usang "Qty. 10 x 3,500" sampai reload. Setelah reload keranjang kosong dan ditinggalkan kosong tanpa sisa panel ringkasan.
+
+Catatan: halaman keranjang butuh login sehingga tidak bisa di-capture jadi PNG lewat Microlink; tugas browser juga tidak dapat menyimpan tangkapan layar sebagai file — bukti PNG retest keranjang hari ini tidak ada; hasil dicatat di notes ini.
