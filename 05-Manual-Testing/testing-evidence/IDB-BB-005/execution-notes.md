@@ -148,3 +148,9 @@ Bukti: step-03-retest-detail-wingko-2026-12-21.png (tangkapan Microlink; "Diliha
 Harga utama Wingko masih "3,500" tanpa awalan "Rp" ("Minimal Order 10 Pc", "Stok 10 Pc"); produk terkait di bawahnya justru sudah memakai "Rp 3.500". "Dilihat 204 kali" saat diuji browser, naik 205 kali pada reload dan 206 kali pada kunjungan siklus kedua (kartu homepage 202 kali, "Rp 3.500"). IDB-BUG-005 tetap Open.
 
 Bukti: step-03-retest-detail-wingko-2026-12-22.png (tangkapan Microlink; "Dilihat 203 kali").
+
+## Retest 23 Des 2026, 08.46 WIB
+
+Harga utama Wingko masih "3,500" tanpa awalan "Rp" ("Minimal Order : 10 Pc", "Stok: 10 Pc"); produk terkait di bawahnya justru sudah memakai "Rp 3.500". "Dilihat 210 kali" saat diuji browser, naik 211 kali pada kunjungan berikutnya (kartu homepage 209 kali, "Rp 3.500"). IDB-BUG-005 tetap Open.
+
+Bukti: PNG hari ini tidak tersedia — Microlink mencapai batas harian (hasil kosong/ERATE) dan layanan alternatif terhalang pemeriksaan Cloudflare; hasil diverifikasi langsung di browser.
